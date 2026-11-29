@@ -31,7 +31,7 @@
 
 ## 个人项目
 
-- **[ease2k 博客 · Spring Boot 版](https://github.com/ease2K/ease2k-blog-springboot-public)** — 目前主要维护的版本。我把博客后端从 Node.js 迁移到 Spring Boot，保留了 React 前端和 SQLite 数据格式。项目支持 Markdown 写作、草稿与发布、全文搜索和 RSS。
+- **[ease2k 博客 · Spring Boot 版](https://github.com/ease2K/ease2k-blog-springboot-public)** — 目前主要维护的版本。我把博客后端从 Node.js 迁移到 Spring Boot，沿用 React 前端，并将数据库从 SQLite 迁移到 PostgreSQL。项目支持 Markdown 写作、草稿与发布、全文搜索和 RSS。
 - **[ease2k 博客 · Node.js 版](https://github.com/ease2K/ease2k-blog-public)** — 博客的早期实现，使用 Node.js、React 和 Vite，可与 Spring Boot 版对照阅读。
 
 ## 技术栈

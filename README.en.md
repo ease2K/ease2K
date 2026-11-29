@@ -31,7 +31,7 @@ I also compete in programming contests using C++ and have published introductory
 
 ## Projects
 
-- **[ease2k Blog — Spring Boot version](https://github.com/ease2K/ease2k-blog-springboot-public)** — The version I currently maintain. I migrated the backend from Node.js to Spring Boot while keeping the React frontend and SQLite data format. The blog supports Markdown editing, drafts and publishing, full-text search, and RSS.
+- **[ease2k Blog — Spring Boot version](https://github.com/ease2K/ease2k-blog-springboot-public)** — The version I currently maintain. I migrated the backend from Node.js to Spring Boot, kept the React frontend, and moved the database from SQLite to PostgreSQL. The blog supports Markdown editing, drafts and publishing, full-text search, and RSS.
 - **[ease2k Blog — Node.js version](https://github.com/ease2K/ease2k-blog-public)** — The original implementation, built with Node.js, React, and Vite. You can compare it with the Spring Boot version to see how the same blog works with two backends.
 
 ## Tech stack
