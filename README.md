@@ -36,7 +36,7 @@
 
 ## 技术栈
 
-- **后端** · Java 27、Spring Boot 4.1.2、Spring Framework 7.0.10（Spring MVC、Spring JDBC、Spring AOP）、WebSocket、JWT
+- **后端** · Java 21、Spring Boot 4.1.2、Spring Framework 7.0.10（Spring MVC、Spring JDBC、Spring AOP）、WebSocket、JWT
 - **数据访问与数据库** · MyBatis 3.5.19、MyBatis-Spring 4.0.0、SQLite 3.53.4（SQLite JDBC 3.53.4.0）、MySQL 26.7.0（本机）、PostgreSQL 18.3（本机）
 - **缓存** · Redis 8.12.0（本机）
 - **Node.js** · 本机 25.8.1，项目要求 22.13.0 或更新版本

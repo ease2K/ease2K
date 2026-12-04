@@ -36,7 +36,7 @@ I also compete in programming contests using C++ and have published introductory
 
 ## Tech stack
 
-- **Backend** · Java 27, Spring Boot 4.1.2, Spring Framework 7.0.10 (Spring MVC, Spring JDBC, and Spring AOP), WebSocket, JWT
+- **Backend** · Java 21, Spring Boot 4.1.2, Spring Framework 7.0.10 (Spring MVC, Spring JDBC, and Spring AOP), WebSocket, JWT
 - **Data access and databases** · MyBatis 3.5.19, MyBatis-Spring 4.0.0, SQLite 3.53.4 (SQLite JDBC 3.53.4.0), MySQL 26.7.0 (local), PostgreSQL 18.3 (local)
 - **Caching** · Redis 8.12.0 (local)
 - **Node.js** · 25.8.1 locally. The projects require 22.13.0 or newer.
