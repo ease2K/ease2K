@@ -1,9 +1,9 @@
 <!-- 横幅与图标使用仓库内的相对路径，两个语言版本共用。 -->
-<img src="./assets/night.svg" width="100%" alt="Hi, I'm ease2K — Java Backend Developer · Competitive Programmer">
+<img src="./assets/night.svg" width="100%" alt="Hi, I'm ease2K — Java Backend Developer · Former Competitive Programmer">
 
 <p align="center"><a href="https://eas1ng-ease2k.cn/">Blog</a>　·　<a href="./README.md">简体中文</a> · <b>English</b></p>
 
-<p>I’m <b>eAs1nGG-_-</b>, a computer science student at Huazhong Agricultural University. I build Java backends and compete in C++. I write about my projects on my blog and have contributed beginner problems to HZAUOJ.</p>
+<p>I’m <b>eAs1nGG-_-</b>, a Computer Science and Technology student at Huazhong Agricultural University and a former competitive programmer. I competed in ICPC and CCPC contests, earning a silver medal at the CCPC National Invitational in Qinhuangdao and a bronze medal plus the Fastest Solve Award at the ICPC Liaoning Provincial Contest. I now focus on Java backend development and use personal projects to practice backend services, databases, and frontend-backend integration.<br>I maintain a personal blog for project notes. I migrated its backend from Node.js to Spring Boot, and I’m building a takeout system with an H5 customer app and a React merchant dashboard.</p>
 
 ## Featured projects
 
@@ -52,10 +52,14 @@ Compare the Spring Boot implementation with the [ease2k Blog · Node.js](https:/
 
 ## Tech stack
 
-<img src="./assets/stack0.svg" height="25" alt=""> Java · C++ · TypeScript · JavaScript<br>
-<img src="./assets/stack1.svg" height="25" alt=""> Spring Boot · MyBatis · MySQL · PostgreSQL · Redis · SQLite<br>
-<img src="./assets/stack2.svg" height="25" alt=""> React · Vue · Vite · uni-app<br>
-<img src="./assets/stack3.svg" height="25" alt=""> Git · Maven · Nginx · Codex
+<table>
+<tbody>
+<tr><td><strong>Languages</strong></td><td><img height="20" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat&amp;logo=openjdk&amp;logoColor=white"> <img height="20" alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&amp;logo=cplusplus&amp;logoColor=white"> <img height="20" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white"> <img height="20" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=323330"></td></tr>
+<tr><td><strong>Backend & databases</strong></td><td><img height="20" alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&amp;logo=springboot&amp;logoColor=white"> <img height="20" alt="MyBatis" src="https://img.shields.io/badge/MyBatis-303846?style=flat"> <img height="20" alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat&amp;logo=mysql&amp;logoColor=white"> <img height="20" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&amp;logo=postgresql&amp;logoColor=white"> <img height="20" alt="Redis" src="https://img.shields.io/badge/Redis-FF4438?style=flat&amp;logo=redis&amp;logoColor=white"> <img height="20" alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat&amp;logo=sqlite&amp;logoColor=white"></td></tr>
+<tr><td><strong>Frontend</strong></td><td><img height="20" alt="React" src="https://img.shields.io/badge/React-149ECA?style=flat&amp;logo=react&amp;logoColor=white"> <img height="20" alt="Vue.js" src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat&amp;logo=vuedotjs&amp;logoColor=white"> <img height="20" alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat&amp;logo=vite&amp;logoColor=white"> <img height="20" alt="uni-app" src="https://img.shields.io/badge/uni-app-2B9939?style=flat"></td></tr>
+<tr><td><strong>Tools</strong></td><td><img height="20" alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat&amp;logo=git&amp;logoColor=white"> <img height="20" alt="Maven" src="https://img.shields.io/badge/Maven-C71A36?style=flat&amp;logo=apachemaven&amp;logoColor=white"> <img height="20" alt="Nginx" src="https://img.shields.io/badge/Nginx-009639?style=flat&amp;logo=nginx&amp;logoColor=white"> <img height="20" alt="Codex" src="https://img.shields.io/badge/Codex-412991?style=flat&amp;logo=openai&amp;logoColor=white"></td></tr>
+</tbody>
+</table>
 
 ## GitHub activity
 

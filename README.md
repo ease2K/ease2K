@@ -1,9 +1,9 @@
 <!-- 横幅与图标使用仓库内的相对路径，两个语言版本共用。 -->
-<img src="./assets/night.svg" width="100%" alt="Hi, I'm ease2K — Java Backend Developer · Competitive Programmer">
+<img src="./assets/night.svg" width="100%" alt="Hi, I'm ease2K — Java Backend Developer · Former Competitive Programmer">
 
 <p align="center"><a href="https://eas1ng-ease2k.cn/">个人博客</a>　·　<b>简体中文</b> · <a href="./README.en.md">English</a></p>
 
-<p>我是 <b>eAs1nGG-_-</b>，在华中农业大学读计算机科学与技术。主要用 Java 写后端，也用 C++ 参加算法竞赛。<br>我在个人博客里记录项目实践和技术笔记，也在 HZAUOJ 出过入门题。</p>
+<p>我是 <b>eAs1nGG-_-</b>，华中农业大学计算机科学与技术专业学生，曾是一名算法竞赛选手，参加 ICPC、CCPC 等程序设计赛事，并获得 CCPC 秦皇岛全国邀请赛银奖、ICPC 辽宁省赛铜奖和最快解题奖。现在主要专注于 Java 后端开发，通过个人项目持续实践后端服务、数据库和前后端协作。<br>我维护个人博客并记录项目实践和技术笔记，已将博客后端从 Node.js 迁移至 Spring Boot，同时开发包含 H5 顾客端和 React 商家工作台的外卖系统。</p>
 
 ## 精选项目
 
@@ -52,10 +52,14 @@
 
 ## 技术栈
 
-<img src="./assets/stack0.svg" height="25" alt=""> Java · C++ · TypeScript · JavaScript<br>
-<img src="./assets/stack1.svg" height="25" alt=""> Spring Boot · MyBatis · MySQL · PostgreSQL · Redis · SQLite<br>
-<img src="./assets/stack2.svg" height="25" alt=""> React · Vue · Vite · uni-app<br>
-<img src="./assets/stack3.svg" height="25" alt=""> Git · Maven · Nginx · Codex
+<table>
+<tbody>
+<tr><td><strong>语言</strong></td><td><img height="20" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat&amp;logo=openjdk&amp;logoColor=white"> <img height="20" alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&amp;logo=cplusplus&amp;logoColor=white"> <img height="20" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white"> <img height="20" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=323330"></td></tr>
+<tr><td><strong>后端与数据库</strong></td><td><img height="20" alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&amp;logo=springboot&amp;logoColor=white"> <img height="20" alt="MyBatis" src="https://img.shields.io/badge/MyBatis-303846?style=flat"> <img height="20" alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat&amp;logo=mysql&amp;logoColor=white"> <img height="20" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&amp;logo=postgresql&amp;logoColor=white"> <img height="20" alt="Redis" src="https://img.shields.io/badge/Redis-FF4438?style=flat&amp;logo=redis&amp;logoColor=white"> <img height="20" alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat&amp;logo=sqlite&amp;logoColor=white"></td></tr>
+<tr><td><strong>前端</strong></td><td><img height="20" alt="React" src="https://img.shields.io/badge/React-149ECA?style=flat&amp;logo=react&amp;logoColor=white"> <img height="20" alt="Vue.js" src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat&amp;logo=vuedotjs&amp;logoColor=white"> <img height="20" alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat&amp;logo=vite&amp;logoColor=white"> <img height="20" alt="uni-app" src="https://img.shields.io/badge/uni-app-2B9939?style=flat"></td></tr>
+<tr><td><strong>工具</strong></td><td><img height="20" alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat&amp;logo=git&amp;logoColor=white"> <img height="20" alt="Maven" src="https://img.shields.io/badge/Maven-C71A36?style=flat&amp;logo=apachemaven&amp;logoColor=white"> <img height="20" alt="Nginx" src="https://img.shields.io/badge/Nginx-009639?style=flat&amp;logo=nginx&amp;logoColor=white"> <img height="20" alt="Codex" src="https://img.shields.io/badge/Codex-412991?style=flat&amp;logo=openai&amp;logoColor=white"></td></tr>
+</tbody>
+</table>
 
 ## GitHub 贡献记录
 
