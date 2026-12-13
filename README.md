@@ -1,7 +1,7 @@
 <!-- 横幅与图标使用仓库内的相对路径，两个语言版本共用。 -->
 <img src="./assets/night.svg" width="100%" alt="Hi, I'm ease2K — Java Backend Developer · Competitive Programmer">
 
-<p align="center"><a href="https://eas1ng-ease2k.cn/">个人博客</a>　·　<a href="http://acm.hzau.edu.cn/">HZAUOJ</a>　·　<b>简体中文</b> · <a href="./README.en.md">English</a></p>
+<p align="center"><a href="https://eas1ng-ease2k.cn/">个人博客</a>　·　<b>简体中文</b> · <a href="./README.en.md">English</a></p>
 
 <p>我是 <b>eAs1nGG-_-</b>，在华中农业大学读计算机科学与技术。主要用 Java 写后端，也用 C++ 参加算法竞赛。<br>我在个人博客里记录项目实践和技术笔记，也在 HZAUOJ 出过入门题。</p>
 
@@ -59,7 +59,7 @@
 
 ## GitHub 贡献记录
 
-<!-- 公开日历的静态快照，按周日到周六汇总。 -->
-<img src="./assets/weeks.svg" width="100%" alt="126 contributions · 2026-10-25 – 2026-12-12">
+<!-- GitHub Actions 每天更新图中的日期和计数，两种语言共用。 -->
+<img src="./assets/weeks.svg" width="100%" alt="近 49 天的 GitHub 贡献记录">
 
-<sub>按周统计，最右侧为 12 月 6 日至 12 日 · <a href="https://github.com/ease2K#year-list-container">查看最新记录</a></sub>
+<sub>每天更新，每柱代表 7 天，最右侧为最近 7 天 · <a href="https://github.com/ease2K#year-list-container">查看最新记录</a></sub>

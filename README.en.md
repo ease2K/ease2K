@@ -1,7 +1,7 @@
 <!-- 横幅与图标使用仓库内的相对路径，两个语言版本共用。 -->
 <img src="./assets/night.svg" width="100%" alt="Hi, I'm ease2K — Java Backend Developer · Competitive Programmer">
 
-<p align="center"><a href="https://eas1ng-ease2k.cn/">Blog</a>　·　<a href="http://acm.hzau.edu.cn/">HZAUOJ</a>　·　<a href="./README.md">简体中文</a> · <b>English</b></p>
+<p align="center"><a href="https://eas1ng-ease2k.cn/">Blog</a>　·　<a href="./README.md">简体中文</a> · <b>English</b></p>
 
 <p>I’m <b>eAs1nGG-_-</b>, a computer science student at Huazhong Agricultural University. I build Java backends and compete in C++. I write about my projects on my blog and have contributed beginner problems to HZAUOJ.</p>
 
@@ -59,7 +59,7 @@ Compare the Spring Boot implementation with the [ease2k Blog · Node.js](https:/
 
 ## GitHub activity
 
-<!-- 公开日历的静态快照，按周日到周六汇总。 -->
-<img src="./assets/weeks.svg" width="100%" alt="126 contributions · 2026-10-25 – 2026-12-12">
+<!-- GitHub Actions 每天更新图中的日期和计数，两种语言共用。 -->
+<img src="./assets/weeks.svg" width="100%" alt="GitHub contributions over 49 days">
 
-<sub>Weekly totals, ending with December 6–12 · <a href="https://github.com/ease2K#year-list-container">Live activity</a></sub>
+<sub>Updated daily. Each bar covers 7 days, newest on the right · <a href="https://github.com/ease2K#year-list-container">Live activity</a></sub>
