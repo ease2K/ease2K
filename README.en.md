@@ -1,21 +1,40 @@
-# eAs1nGG-_- · ease2K
+<!-- 横幅与图标使用仓库内的相对路径，两个语言版本共用。 -->
+<img src="./assets/night.svg" width="100%" alt="Hi, I'm ease2K — Java Backend Developer · Competitive Programmer">
 
-[简体中文](./README.md) · **English**
+<p align="center"><a href="https://eas1ng-ease2k.cn/">Blog</a>　·　<a href="http://acm.hzau.edu.cn/">HZAUOJ</a>　·　<a href="./README.md">简体中文</a> · <b>English</b></p>
 
-I study Computer Science and Technology at Huazhong Agricultural University, with a focus on Java backend development. I am also learning Redis. I develop and maintain a personal blog where I share technical notes and document my project work. The blog uses Spring Boot and MyBatis on the backend and React and TypeScript on the frontend.
+<p>I’m <b>eAs1nGG-_-</b>, a computer science student at Huazhong Agricultural University. I build Java backends and compete in C++. I write about my projects on my blog and have contributed beginner problems to HZAUOJ.</p>
 
-I also compete in programming contests using C++ and have published introductory problems on HZAUOJ.
+## Featured projects
 
-[Personal blog](https://eas1ng-ease2k.cn/) · [HZAUOJ](http://acm.hzau.edu.cn/)
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ease2K/ease2k-blog-springboot-public">ease2k Blog</a></h3>
+<p>I moved my blog from Node.js to Spring Boot and kept the React frontend. It supports Markdown drafts, full-text search and RSS.</p>
+<code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ease2K/ease2k-Takeout-public">ease2k-Takeout</a></h3>
+<p>Customers order on the mobile web. The backend locks cart items to prevent duplicate orders. Once the simulated payment transaction commits, WebSocket delivers an alert to the React dashboard.</p>
+<code>Spring Boot</code> <code>MySQL</code> <code>WebSocket</code>
+</td>
+</tr>
+</table>
 
-## Contests and awards
+Compare the Spring Boot implementation with the [ease2k Blog · Node.js](https://github.com/ease2K/ease2k-blog-public) version.
 
-### Awards
+## Competitive programming
+
+🥈 **Silver**　2026 CCPC Invitational, Qinhuangdao<br>
+🥉 **Bronze**　2026 ICPC Liaoning Provincial Contest<br>
+⚡ **Fastest Solve Award**　2026 ICPC Liaoning Provincial Contest
+
+<details>
+<summary>5 more awards and 4 other contests</summary>
 
 | Contest | Award |
 | --- | --- |
-| 2026 China Collegiate Programming Contest (CCPC) National Invitational (Qinhuangdao) | **Silver Medal** |
-| 2026 ICPC China Liaoning Provincial Programming Contest | **Bronze Medal and Fastest Solve Award** |
 | 2026 China Collegiate Computing Contest: Group Programming Ladder Tournament (Hubei, Huashan Lunjian Division) | Third Prize, Team Award (HZAU Team 2) |
 | 2026 9th Nowcoder Summer Multi-School Training Camp | Third Prize |
 | 2026 9th Nowcoder Winter Algorithm Foundation Training Camp | Second Prize |
@@ -29,19 +48,18 @@ I also compete in programming contests using C++ and have published introductory
 - 51st ICPC Asia Regional Contest (Shenyang)
 - 12th China Collegiate Programming Contest (CCPC), Xiamen Site
 
-## Projects
-
-- **[ease2k Blog — Spring Boot version](https://github.com/ease2K/ease2k-blog-springboot-public)** — The version I currently maintain. I migrated the backend from Node.js to Spring Boot while keeping the React frontend and SQLite data format. The blog supports Markdown editing, drafts and publishing, full-text search, and RSS.
-- **[ease2k Blog — Node.js version](https://github.com/ease2K/ease2k-blog-public)** — The original implementation, built with Node.js, React, and Vite. You can compare it with the Spring Boot version to see how the same blog works with two backends.
+</details>
 
 ## Tech stack
 
-- **Backend** · Java 21, Spring Boot 4.1.2, Spring Framework 7.0.10 (Spring MVC, Spring JDBC, and Spring AOP), WebSocket, JWT
-- **Data access and databases** · MyBatis 3.5.19, MyBatis-Spring 4.0.0, SQLite 3.53.4 (SQLite JDBC 3.53.4.0), MySQL 26.7.0 (local), PostgreSQL 18.3 (local)
-- **Caching** · Redis 8.12.0 (local)
-- **Node.js** · 25.8.1 locally. The projects require 22.13.0 or newer.
-- **Frontend** · HTML, CSS, JavaScript, TypeScript 5.9.3, React 19.2.6, Vite 8.0.13, Vue 3.5.24 (learning projects), uni-app, WeChat Mini Program
-- **Version control** · Git 2.56.1 (local version)
-- **Build and deployment** · Maven 3.9.16 and Nginx 1.31.8 (local versions)
-- **AI-assisted development** · Proficient with Codex and similar tools for vibe coding (local Codex CLI 0.171.0-alpha.13)
-- **Competitive programming** · C++23, STL (local compiler: GCC 15.2.0)
+<img src="./assets/stack0.svg" height="25" alt=""> Java · C++ · TypeScript · JavaScript<br>
+<img src="./assets/stack1.svg" height="25" alt=""> Spring Boot · MyBatis · MySQL · PostgreSQL · Redis · SQLite<br>
+<img src="./assets/stack2.svg" height="25" alt=""> React · Vue · Vite · uni-app<br>
+<img src="./assets/stack3.svg" height="25" alt=""> Git · Maven · Nginx · Codex
+
+## GitHub activity
+
+<!-- 公开日历的静态快照，按周日到周六汇总。 -->
+<img src="./assets/weeks.svg" width="100%" alt="126 contributions · 2026-10-25 – 2026-12-12">
+
+<sub>Weekly totals, ending with December 6–12 · <a href="https://github.com/ease2K#year-list-container">Live activity</a></sub>
