@@ -56,11 +56,53 @@ Compare the Spring Boot implementation with the [ease2k Blog · Node.js](https:/
 ## Tech stack
 
 <table>
+<!-- 两种语言共用本地徽章，按技术类别对齐。 -->
 <tbody>
-<tr><td><strong>Languages</strong></td><td><img height="20" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat&amp;logo=openjdk&amp;logoColor=white"> <img height="20" alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&amp;logo=cplusplus&amp;logoColor=white"> <img height="20" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white"> <img height="20" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=323330"></td></tr>
-<tr><td><strong>Backend & databases</strong></td><td><img height="20" alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&amp;logo=springboot&amp;logoColor=white"> <img height="20" alt="MyBatis" src="https://img.shields.io/badge/MyBatis-303846?style=flat"> <img height="20" alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat&amp;logo=mysql&amp;logoColor=white"> <img height="20" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&amp;logo=postgresql&amp;logoColor=white"> <img height="20" alt="Redis" src="https://img.shields.io/badge/Redis-FF4438?style=flat&amp;logo=redis&amp;logoColor=white"> <img height="20" alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat&amp;logo=sqlite&amp;logoColor=white"></td></tr>
-<tr><td><strong>Frontend</strong></td><td><img height="20" alt="React" src="https://img.shields.io/badge/React-149ECA?style=flat&amp;logo=react&amp;logoColor=white"> <img height="20" alt="Vue.js" src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat&amp;logo=vuedotjs&amp;logoColor=white"> <img height="20" alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat&amp;logo=vite&amp;logoColor=white"> <img height="20" alt="uni-app" src="https://img.shields.io/badge/uni-app-2B9939?style=flat"></td></tr>
-<tr><td><strong>Tools</strong></td><td><img height="20" alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat&amp;logo=git&amp;logoColor=white"> <img height="20" alt="Maven" src="https://img.shields.io/badge/Maven-C71A36?style=flat&amp;logo=apachemaven&amp;logoColor=white"> <img height="20" alt="Nginx" src="https://img.shields.io/badge/Nginx-009639?style=flat&amp;logo=nginx&amp;logoColor=white"> <img height="20" alt="Codex" src="https://img.shields.io/badge/Codex-412991?style=flat&amp;logo=openai&amp;logoColor=white"></td></tr>
+<tr>
+<td valign="middle"><strong>Languages</strong></td>
+<td>
+<img src="./assets/tech/java.svg" width="96" height="26" alt="Java">
+<img src="./assets/tech/cplusplus.svg" width="96" height="26" alt="C++">
+<img src="./assets/tech/typescript.svg" width="96" height="26" alt="TypeScript">
+<img src="./assets/tech/javascript.svg" width="96" height="26" alt="JavaScript">
+</td>
+</tr>
+<tr>
+<td valign="middle"><strong>Backend</strong></td>
+<td>
+<img src="./assets/tech/springboot.svg" width="96" height="26" alt="Spring Boot">
+<img src="./assets/tech/mybatis.svg" width="96" height="26" alt="MyBatis">
+</td>
+</tr>
+<tr>
+<td valign="middle"><strong>Data stores</strong></td>
+<td>
+<img src="./assets/tech/mysql.svg" width="96" height="26" alt="MySQL">
+<img src="./assets/tech/postgresql.svg" width="96" height="26" alt="PostgreSQL">
+<img src="./assets/tech/redis.svg" width="96" height="26" alt="Redis">
+<img src="./assets/tech/sqlite.svg" width="96" height="26" alt="SQLite">
+</td>
+</tr>
+<tr>
+<td valign="middle"><strong>Frontend</strong></td>
+<td>
+<img src="./assets/tech/html.svg" width="96" height="26" alt="HTML">
+<img src="./assets/tech/css.svg" width="96" height="26" alt="CSS">
+<img src="./assets/tech/react.svg" width="96" height="26" alt="React">
+<img src="./assets/tech/vuedotjs.svg" width="96" height="26" alt="Vue.js">
+<img src="./assets/tech/vite.svg" width="96" height="26" alt="Vite">
+<img src="./assets/tech/uni-app.svg" width="96" height="26" alt="uni-app">
+</td>
+</tr>
+<tr>
+<td valign="middle"><strong>Tools</strong></td>
+<td>
+<img src="./assets/tech/git.svg" width="96" height="26" alt="Git">
+<img src="./assets/tech/apachemaven.svg" width="96" height="26" alt="Maven">
+<img src="./assets/tech/nginx.svg" width="96" height="26" alt="Nginx">
+<img src="./assets/tech/codex.svg" width="96" height="26" alt="Codex">
+</td>
+</tr>
 </tbody>
 </table>
 
