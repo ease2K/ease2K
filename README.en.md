@@ -5,7 +5,7 @@
 
 <p align="center"><code>@ease2K</code> · eAs1nGG-_- · Huazhong Agricultural University</p>
 
-<p align="center"><a href="mailto:eas1ng@outlook.com">eas1ng@outlook.com</a>　·　<a href="https://eas1ng-ease2k.cn/">Blog</a>　·　<a href="https://github.com/ease2K?tab=repositories">Projects</a>　·　<b>English</b> / <a href="./README.zh-CN.md">简体中文</a></p>
+<p align="center"><a href="mailto:eas1ng@outlook.com">Mail</a>　·　<a href="https://ease2k.github.io/">Website</a>　·　<a href="https://eas1ng-ease2k.cn/">Blog</a>　·　<a href="https://github.com/ease2K?tab=repositories">Projects</a>　·　<b>English</b> / <a href="./README.zh-CN.md">简体中文</a></p>
 
 ## 👋 About me
 
