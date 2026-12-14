@@ -46,10 +46,10 @@ Compare the Spring Boot implementation with the [ease2k Blog · Node.js](https:/
 
 ### Other contests
 
-- 2026 ICPC China Shenyang National Invitational Programming Contest
-- 51st ICPC Asia Regional Contest (Xi'an)
-- 51st ICPC Asia Regional Contest (Shenyang)
-- 12th China Collegiate Programming Contest (CCPC), Xiamen Site
+- 2026 ICPC China Shenyang National Invitational Programming Contest · **185th**
+- 51st ICPC Asia Regional Contest (Xi'an) · **310th**
+- 51st ICPC Asia Regional Contest (Shenyang) · **291st**
+- 12th China Collegiate Programming Contest (CCPC), Xiamen Site · **187th**
 
 </details>
 
