@@ -1,7 +1,9 @@
 <!-- 横幅和身份文字分开，便于双语切换。 -->
 <img src="./assets/header.svg" width="100%" alt="Hi, I’m ease2K">
 
-<p align="center"><b>全栈开发者</b>　·　专注 Java 后端　·　曾是算法竞赛选手</p>
+<p align="center"><b>AI 全栈开发者</b>　·　曾是算法竞赛选手</p>
+
+<p align="center">📍 武汉 · 天津</p>
 
 <p align="center"><code>@ease2K</code> · eAs1nGG-_- · 华中农业大学</p>
 
@@ -9,11 +11,10 @@
 
 ## 👋 关于我
 
-- 我在华中农业大学读**计算机科学与技术**，目前主攻 **Java 后端开发**，同时构建全栈应用。
-- 我用 Spring Boot 和 MyBatis 开发接口，用 React、Vue 和 TypeScript 写前端。
-- 我用 Codex 比较实现方案、排查问题并编写测试。
-- 我曾用 C++ 参加 ICPC 和 CCPC，现在也在个人博客里记录项目实践。
-- 📍 常驻武汉和天津。
+- 🎓 我是华中农业大学计算机科学与技术专业学生，主攻 AI 辅助的全栈应用开发。
+- 🛠️ 我使用 Spring Boot 和 MyBatis 开发后端服务，使用 React、Vue 和 TypeScript 构建前端界面。
+- 🧠 我熟练使用 Codex 等 AI 辅助开发工具进行需求分析、方案比较、问题排查和测试编写。
+- 🏆 我曾使用 C++ 参加 ICPC 和 CCPC 竞赛，目前在个人博客中记录项目实践。
 
 ## 🚀 精选项目
 
