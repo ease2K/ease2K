@@ -1,7 +1,9 @@
 <!-- 横幅和身份文字分开，便于双语切换。 -->
 <img src="./assets/header.svg" width="100%" alt="Hi, I’m ease2K">
 
-<p align="center"><b>Full-Stack Developer</b>　·　Java Backend Focus　·　Former Competitive Programmer</p>
+<p align="center"><b>AI Full-Stack Developer</b>　·　Former Competitive Programmer</p>
+
+<p align="center">📍 Wuhan · Tianjin</p>
 
 <p align="center"><code>@ease2K</code> · eAs1nGG-_- · Huazhong Agricultural University</p>
 
@@ -9,11 +11,10 @@
 
 ## 👋 About me
 
-- I study **Computer Science and Technology** at HZAU and focus on **Java backend development** while building full-stack applications.
-- I build APIs with Spring Boot and MyBatis, and web interfaces with React, Vue and TypeScript.
-- I use Codex to compare implementation approaches, debug issues and write tests.
-- I used to compete in ICPC and CCPC contests in C++. Now I write about my projects on my blog.
-- 📍 Based in Wuhan and Tianjin, China.
+- 🎓 I am a Computer Science and Technology student at HZAU, focused on AI-assisted full-stack application development.
+- 🛠️ I build backend services with Spring Boot and MyBatis, and web interfaces with React, Vue and TypeScript.
+- 🧠 I am proficient in using Codex and other AI-assisted development tools to analyze requirements, compare implementation approaches, debug issues and write tests.
+- 🏆 I used to compete in ICPC and CCPC contests with C++, and now document my project practices on my blog.
 
 ## 🚀 Featured projects
 
