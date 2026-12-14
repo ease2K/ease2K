@@ -3,7 +3,7 @@
 
 <p align="center"><b>AI Full-Stack Developer</b>　·　Former Competitive Programmer</p>
 
-<p align="center">📍 Wuhan · Tianjin</p>
+<p align="center">📍 Wuhan & Tianjin, China</p>
 
 <p align="center"><code>@ease2K</code> · eAs1nGG-_- · Huazhong Agricultural University</p>
 
