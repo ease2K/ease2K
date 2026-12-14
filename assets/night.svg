@@ -11,4 +11,5 @@
 <path d="M-11 18h2v2h-2z" fill="#adf1ff"/></g>
 <text x="57" y="76" font-size="24" fill="#b8dcff" font-family="monospace">Hi, I'm</text>
 <text x="52" y="158" font-size="94" font-weight="bold" letter-spacing="-4" fill="white">ease2K<tspan fill="#8eefff" font-size="64">_</tspan></text>
-<text x="58" y="205" font-size="24" font-weight="500" fill="white">Java Backend Developer  ·  Competitive Programmer</text></g></svg>
+<!-- 缩小副标题字号，为右侧插画留出空间。 -->
+<text x="58" y="205" font-size="21" font-weight="500" fill="white">Java Backend Developer  ·  Former Competitive Programmer</text></g></svg>

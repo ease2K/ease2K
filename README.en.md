@@ -26,9 +26,12 @@ Compare the Spring Boot implementation with the [ease2k Blog · Node.js](https:/
 
 ## Competitive programming
 
-🥈 **Silver**　2026 CCPC Invitational, Qinhuangdao<br>
-🥉 **Bronze**　2026 ICPC Liaoning Provincial Contest<br>
-⚡ **Fastest Solve Award**　2026 ICPC Liaoning Provincial Contest
+<!-- 同一赛事的奖项并列展示，赛事全名单独占一行。 -->
+🥈 **Silver Medal**<br>
+2026 China Collegiate Programming Contest (CCPC) National Invitational (Qinhuangdao)
+
+🥉 **Bronze Medal**　⚡ **Fastest Solve Award**<br>
+2026 ICPC China Liaoning Provincial Programming Contest
 
 <details>
 <summary>5 more awards and 4 other contests</summary>
