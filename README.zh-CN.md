@@ -18,24 +18,25 @@
 
 ## 🚀 精选项目
 
+<!-- 按内容分行，简介换行时两侧技术栈和链接仍保持对齐。 -->
 <table>
 <tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ease2K/ease2k-blog-springboot-public">ease2k Blog</a></h3>
-<p>我把博客后端从 Node.js 迁到 Spring Boot，保留了 React 前端。新版支持 Markdown 草稿、全文搜索和 RSS 订阅。</p>
-<code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code>
-<br><sub><a href="https://github.com/ease2K/ease2k-blog-springboot-public#readme">README 与本地启动</a></sub>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ease2K/ease2k-Takeout-public">ease2k-Takeout</a></h3>
-<p>顾客在 H5 下单时，后端锁定购物车条目，防止重复下单。模拟支付事务提交后，商家在 React 工作台实时收到来单提醒。</p>
-<code>Spring Boot</code> <code>MySQL</code> <code>WebSocket</code>
-<br><sub><a href="https://github.com/ease2K/ease2k-Takeout-public#readme">README 与本地启动</a> · <a href="https://github.com/ease2K/ease2k-Takeout-public/tree/main/api">OpenAPI 接口契约</a></sub>
-</td>
+<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-blog-springboot-public">ease2k Blog</a></th>
+<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-Takeout-public">ease2k-Takeout</a></th>
+</tr>
+<tr>
+<td valign="top">个人博客，后端从 Node.js 迁移至 Spring Boot，支持 Markdown 草稿、全文搜索和 RSS 订阅。</td>
+<td valign="top">全栈外卖平台，支持防重复下单、模拟支付和实时来单提醒。</td>
+</tr>
+<tr>
+<td><code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code></td>
+<td><code>Spring Boot</code> <code>MySQL</code> <code>WebSocket</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/ease2K/ease2k-blog-springboot-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-blog-public">Node.js 版</a></td>
+<td><a href="https://github.com/ease2K/ease2k-Takeout-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-Takeout-public/tree/main/api">OpenAPI</a></td>
 </tr>
 </table>
-
-想看迁移前的实现，可以对照阅读 [ease2k Blog · Node.js](https://github.com/ease2K/ease2k-blog-public)。
 
 ## 🏆 算法竞赛
 

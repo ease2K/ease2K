@@ -18,24 +18,25 @@
 
 ## 🚀 Featured projects
 
+<!-- 按内容分行，简介换行时两侧技术栈和链接仍保持对齐。 -->
 <table>
 <tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ease2K/ease2k-blog-springboot-public">ease2k Blog</a></h3>
-<p>I moved my blog from Node.js to Spring Boot and kept the React frontend. It supports Markdown drafts, full-text search and RSS.</p>
-<code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code>
-<br><sub><a href="https://github.com/ease2K/ease2k-blog-springboot-public#readme">README and local setup</a></sub>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ease2K/ease2k-Takeout-public">ease2k-Takeout</a></h3>
-<p>Customers order on the mobile web. The backend locks cart items to prevent duplicate orders. Once the simulated payment transaction commits, WebSocket delivers an alert to the React dashboard.</p>
-<code>Spring Boot</code> <code>MySQL</code> <code>WebSocket</code>
-<br><sub><a href="https://github.com/ease2K/ease2k-Takeout-public#readme">README and local setup</a> · <a href="https://github.com/ease2K/ease2k-Takeout-public/tree/main/api">OpenAPI contracts</a></sub>
-</td>
+<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-blog-springboot-public">ease2k Blog</a></th>
+<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-Takeout-public">ease2k-Takeout</a></th>
+</tr>
+<tr>
+<td valign="top">A personal blog migrated from Node.js to Spring Boot, featuring Markdown drafts, full-text search and RSS feeds.</td>
+<td valign="top">A full-stack food ordering platform featuring duplicate order prevention, simulated payments and real-time order notifications.</td>
+</tr>
+<tr>
+<td><code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code></td>
+<td><code>Spring Boot</code> <code>MySQL</code> <code>WebSocket</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/ease2K/ease2k-blog-springboot-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-blog-public">Node.js Version</a></td>
+<td><a href="https://github.com/ease2K/ease2k-Takeout-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-Takeout-public/tree/main/api">OpenAPI</a></td>
 </tr>
 </table>
-
-Compare the Spring Boot implementation with the [ease2k Blog · Node.js](https://github.com/ease2K/ease2k-blog-public) version.
 
 ## 🏆 Competitive programming
 
