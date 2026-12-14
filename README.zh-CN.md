@@ -3,7 +3,7 @@
 
 <p align="center"><b>AI 全栈开发者</b>　·　曾是算法竞赛选手</p>
 
-<p align="center">📍 武汉 · 天津</p>
+<p align="center">📍 Wuhan & Tianjin, China</p>
 
 <p align="center"><code>@ease2K</code> · eAs1nGG-_- · 华中农业大学</p>
 
