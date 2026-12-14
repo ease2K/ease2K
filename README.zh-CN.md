@@ -1,7 +1,7 @@
 <!-- 横幅和身份文字分开，便于双语切换。 -->
 <img src="./assets/header.svg" width="100%" alt="Hi, I’m ease2K">
 
-<p align="center"><b>AI Full-Stack Developer</b>　·　曾是算法竞赛选手</p>
+<p align="center"><b>AI 全栈开发者</b>　·　曾是算法竞赛选手</p>
 
 <p align="center"><code>@ease2K</code> · eAs1nGG-_- · 华中农业大学</p>
 
