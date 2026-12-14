@@ -1,7 +1,7 @@
 <!-- 横幅和身份文字分开，便于双语切换。 -->
 <img src="./assets/header.svg" width="100%" alt="Hi, I’m ease2K">
 
-<p align="center"><b>AI 全栈开发者</b>　·　曾是算法竞赛选手</p>
+<p align="center"><b>全栈开发者</b>　·　专注 Java 后端　·　曾是算法竞赛选手</p>
 
 <p align="center"><code>@ease2K</code> · eAs1nGG-_- · 华中农业大学</p>
 
@@ -9,7 +9,7 @@
 
 ## 👋 关于我
 
-- 我在华中农业大学读**计算机科学与技术**，目前主攻 **Java 后端开发**。
+- 我在华中农业大学读**计算机科学与技术**，目前主攻 **Java 后端开发**，同时构建全栈应用。
 - 我用 Spring Boot 和 MyBatis 开发接口，用 React、Vue 和 TypeScript 写前端。
 - 我用 Codex 比较实现方案、排查问题并编写测试。
 - 我曾用 C++ 参加 ICPC 和 CCPC，现在也在个人博客里记录项目实践。
@@ -23,11 +23,13 @@
 <h3><a href="https://github.com/ease2K/ease2k-blog-springboot-public">ease2k Blog</a></h3>
 <p>我把博客后端从 Node.js 迁到 Spring Boot，保留了 React 前端。新版支持 Markdown 草稿、全文搜索和 RSS 订阅。</p>
 <code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code>
+<br><sub><a href="https://github.com/ease2K/ease2k-blog-springboot-public#readme">README 与本地启动</a></sub>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/ease2K/ease2k-Takeout-public">ease2k-Takeout</a></h3>
 <p>顾客在 H5 下单时，后端锁定购物车条目，防止重复下单。模拟支付事务提交后，商家在 React 工作台实时收到来单提醒。</p>
 <code>Spring Boot</code> <code>MySQL</code> <code>WebSocket</code>
+<br><sub><a href="https://github.com/ease2K/ease2k-Takeout-public#readme">README 与本地启动</a> · <a href="https://github.com/ease2K/ease2k-Takeout-public/tree/main/api">OpenAPI 接口契约</a></sub>
 </td>
 </tr>
 </table>
@@ -108,7 +110,6 @@
 <img src="./assets/tech/git.svg" width="96" height="26" alt="Git">
 <img src="./assets/tech/apachemaven.svg" width="96" height="26" alt="Maven">
 <img src="./assets/tech/nginx.svg" width="96" height="26" alt="Nginx">
-<img src="./assets/tech/codex.svg" width="96" height="26" alt="Codex">
 </td>
 </tr>
 </tbody>
