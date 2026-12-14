@@ -1,7 +1,7 @@
 <!-- 横幅和身份文字分开，便于双语切换。 -->
 <img src="./assets/header.svg" width="100%" alt="Hi, I’m ease2K">
 
-<p align="center"><b>AI Full-Stack Developer</b>　·　Former Competitive Programmer</p>
+<p align="center"><b>Full-Stack Developer</b>　·　Java Backend Focus　·　Former Competitive Programmer</p>
 
 <p align="center"><code>@ease2K</code> · eAs1nGG-_- · Huazhong Agricultural University</p>
 
@@ -9,9 +9,9 @@
 
 ## 👋 About me
 
-- I study **Computer Science and Technology** at HZAU and focus on **Java backend development**.
+- I study **Computer Science and Technology** at HZAU and focus on **Java backend development** while building full-stack applications.
 - I build APIs with Spring Boot and MyBatis, and web interfaces with React, Vue and TypeScript.
-- I use Codex to explore implementations, debug issues and write tests.
+- I use Codex to compare implementation approaches, debug issues and write tests.
 - I used to compete in ICPC and CCPC contests in C++. Now I write about my projects on my blog.
 - 📍 Based in Wuhan and Tianjin, China.
 
@@ -23,11 +23,13 @@
 <h3><a href="https://github.com/ease2K/ease2k-blog-springboot-public">ease2k Blog</a></h3>
 <p>I moved my blog from Node.js to Spring Boot and kept the React frontend. It supports Markdown drafts, full-text search and RSS.</p>
 <code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code>
+<br><sub><a href="https://github.com/ease2K/ease2k-blog-springboot-public#readme">README and local setup</a></sub>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/ease2K/ease2k-Takeout-public">ease2k-Takeout</a></h3>
 <p>Customers order on the mobile web. The backend locks cart items to prevent duplicate orders. Once the simulated payment transaction commits, WebSocket delivers an alert to the React dashboard.</p>
 <code>Spring Boot</code> <code>MySQL</code> <code>WebSocket</code>
+<br><sub><a href="https://github.com/ease2K/ease2k-Takeout-public#readme">README and local setup</a> · <a href="https://github.com/ease2K/ease2k-Takeout-public/tree/main/api">OpenAPI contracts</a></sub>
 </td>
 </tr>
 </table>
@@ -108,7 +110,6 @@ Compare the Spring Boot implementation with the [ease2k Blog · Node.js](https:/
 <img src="./assets/tech/git.svg" width="96" height="26" alt="Git">
 <img src="./assets/tech/apachemaven.svg" width="96" height="26" alt="Maven">
 <img src="./assets/tech/nginx.svg" width="96" height="26" alt="Nginx">
-<img src="./assets/tech/codex.svg" width="96" height="26" alt="Codex">
 </td>
 </tr>
 </tbody>
