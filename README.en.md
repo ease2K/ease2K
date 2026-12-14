@@ -1,11 +1,21 @@
-<!-- 横幅与图标使用仓库内的相对路径，两个语言版本共用。 -->
-<img src="./assets/night.svg" width="100%" alt="Hi, I'm ease2K — Java Backend Developer · Former Competitive Programmer">
+<!-- 横幅和身份文字分开，便于双语切换。 -->
+<img src="./assets/header.svg" width="100%" alt="Hi, I’m ease2K">
 
-<p align="center"><a href="https://eas1ng-ease2k.cn/">Blog</a>　·　<a href="./README.md">简体中文</a> · <b>English</b></p>
+<p align="center"><b>AI Full-Stack Developer</b>　·　Former Competitive Programmer</p>
 
-<p>I’m <b>eAs1nGG-_-</b>, a Computer Science and Technology student at Huazhong Agricultural University and a former competitive programmer. I competed in ICPC and CCPC contests, earning a silver medal at the CCPC National Invitational in Qinhuangdao and a bronze medal plus the Fastest Solve Award at the ICPC Liaoning Provincial Contest. I now focus on Java backend development and use personal projects to practice backend services, databases, and frontend-backend integration.<br>I maintain a personal blog for project notes. I migrated its backend from Node.js to Spring Boot, and I’m building a takeout system with an H5 customer app and a React merchant dashboard.</p>
+<p align="center"><code>@ease2K</code> · eAs1nGG-_- · Huazhong Agricultural University</p>
 
-## Featured projects
+<p align="center"><a href="mailto:eas1ng@outlook.com">eas1ng@outlook.com</a>　·　<a href="https://eas1ng-ease2k.cn/">Blog</a>　·　<a href="https://github.com/ease2K?tab=repositories">Projects</a>　·　<b>English</b> / <a href="./README.zh-CN.md">简体中文</a></p>
+
+## 👋 About me
+
+- I study **Computer Science and Technology** at HZAU and focus on **Java backend development**.
+- I build APIs with Spring Boot and MyBatis, and web interfaces with React, Vue and TypeScript.
+- I use Codex to explore implementations, debug issues and write tests.
+- I used to compete in ICPC and CCPC contests in C++. Now I write about my projects on my blog.
+- 📍 Based in Wuhan and Tianjin, China.
+
+## 🚀 Featured projects
 
 <table>
 <tr>
@@ -24,14 +34,12 @@
 
 Compare the Spring Boot implementation with the [ease2k Blog · Node.js](https://github.com/ease2K/ease2k-blog-public) version.
 
-## Competitive programming
+## 🏆 Competitive programming
 
-<!-- 同一赛事的奖项并列展示，赛事全名单独占一行。 -->
-🥈 **Silver Medal**<br>
-2026 China Collegiate Programming Contest (CCPC) National Invitational (Qinhuangdao)
-
-🥉 **Bronze Medal**　⚡ **Fastest Solve Award**<br>
-2026 ICPC China Liaoning Provincial Programming Contest
+| Competition | Award |
+| --- | --- |
+| 2026 China Collegiate Programming Contest (CCPC) National Invitational (Qinhuangdao) | 🥈 **Silver Medal** |
+| 2026 ICPC China Liaoning Provincial Programming Contest | 🥉 **Bronze Medal**<br>⚡ **Fastest Solve Award** |
 
 <details>
 <summary>5 more awards and 4 other contests</summary>
@@ -53,7 +61,7 @@ Compare the Spring Boot implementation with the [ease2k Blog · Node.js](https:/
 
 </details>
 
-## Tech stack
+## 🛠️ Tech stack
 
 <table>
 <!-- 两种语言共用本地徽章，按技术类别对齐。 -->
@@ -106,9 +114,12 @@ Compare the Spring Boot implementation with the [ease2k Blog · Node.js](https:/
 </tbody>
 </table>
 
-## GitHub activity
+## 📊 GitHub activity
 
 <!-- GitHub Actions 每天更新图中的日期和计数，两种语言共用。 -->
 <img src="./assets/weeks.svg" width="100%" alt="GitHub contributions over 49 days">
 
 <sub>Updated daily. Each bar covers 7 days, newest on the right · <a href="https://github.com/ease2K#year-list-container">Live activity</a></sub>
+
+
+<p align="center"><a href="https://eas1ng-ease2k.cn/">Read my blog</a>　🐈‍⬛</p>

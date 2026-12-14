@@ -1,65 +1,73 @@
-<!-- 横幅与图标使用仓库内的相对路径，两个语言版本共用。 -->
-<img src="./assets/night.svg" width="100%" alt="Hi, I'm ease2K — Java Backend Developer · Former Competitive Programmer">
+<!-- 横幅和身份文字分开，便于双语切换。 -->
+<img src="./assets/header.svg" width="100%" alt="Hi, I’m ease2K">
 
-<p align="center"><a href="https://eas1ng-ease2k.cn/">个人博客</a>　·　<b>简体中文</b> · <a href="./README.en.md">English</a></p>
+<p align="center"><b>AI Full-Stack Developer</b>　·　Former Competitive Programmer</p>
 
-<p>我是 <b>eAs1nGG-_-</b>，华中农业大学计算机科学与技术专业学生，曾是一名算法竞赛选手，参加 ICPC、CCPC 等程序设计赛事，并获得 CCPC 秦皇岛全国邀请赛银奖、ICPC 辽宁省赛铜奖和最快解题奖。现在主要专注于 Java 后端开发，通过个人项目持续实践后端服务、数据库和前后端协作。<br>我维护个人博客并记录项目实践和技术笔记，已将博客后端从 Node.js 迁移至 Spring Boot，同时开发包含 H5 顾客端和 React 商家工作台的外卖系统。</p>
+<p align="center"><code>@ease2K</code> · eAs1nGG-_- · Huazhong Agricultural University</p>
 
-## 精选项目
+<p align="center"><a href="mailto:eas1ng@outlook.com">eas1ng@outlook.com</a>　·　<a href="https://eas1ng-ease2k.cn/">Blog</a>　·　<a href="https://github.com/ease2K?tab=repositories">Projects</a>　·　<b>English</b> / <a href="./README.zh-CN.md">简体中文</a></p>
+
+## 👋 About me
+
+- I study **Computer Science and Technology** at HZAU and focus on **Java backend development**.
+- I build APIs with Spring Boot and MyBatis, and web interfaces with React, Vue and TypeScript.
+- I use Codex to explore implementations, debug issues and write tests.
+- I used to compete in ICPC and CCPC contests in C++. Now I write about my projects on my blog.
+- 📍 Based in Wuhan and Tianjin, China.
+
+## 🚀 Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/ease2K/ease2k-blog-springboot-public">ease2k Blog</a></h3>
-<p>我把博客后端从 Node.js 迁到 Spring Boot，保留了 React 前端。新版支持 Markdown 草稿、全文搜索和 RSS 订阅。</p>
+<p>I moved my blog from Node.js to Spring Boot and kept the React frontend. It supports Markdown drafts, full-text search and RSS.</p>
 <code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/ease2K/ease2k-Takeout-public">ease2k-Takeout</a></h3>
-<p>顾客在 H5 下单时，后端锁定购物车条目，防止重复下单。模拟支付事务提交后，商家在 React 工作台实时收到来单提醒。</p>
+<p>Customers order on the mobile web. The backend locks cart items to prevent duplicate orders. Once the simulated payment transaction commits, WebSocket delivers an alert to the React dashboard.</p>
 <code>Spring Boot</code> <code>MySQL</code> <code>WebSocket</code>
 </td>
 </tr>
 </table>
 
-想看迁移前的实现，可以对照阅读 [ease2k Blog · Node.js](https://github.com/ease2K/ease2k-blog-public)。
+Compare the Spring Boot implementation with the [ease2k Blog · Node.js](https://github.com/ease2K/ease2k-blog-public) version.
 
-## 算法竞赛
+## 🏆 Competitive programming
 
-<!-- 同一赛事的奖项并列展示，赛事全名单独占一行。 -->
-🥈 **银奖**<br>
-2026 年 CCPC 中国大学生程序设计竞赛全国邀请赛（秦皇岛）
-
-🥉 **铜奖**　⚡ **最快解题奖**<br>
-2026 年辽宁省大学生程序设计竞赛暨 ICPC 国际大学生程序设计竞赛（辽宁省赛）
+| Competition | Award |
+| --- | --- |
+| 2026 China Collegiate Programming Contest (CCPC) National Invitational (Qinhuangdao) | 🥈 **Silver Medal** |
+| 2026 ICPC China Liaoning Provincial Programming Contest | 🥉 **Bronze Medal**<br>⚡ **Fastest Solve Award** |
 
 <details>
-<summary>其他 5 项获奖记录与 4 次参赛经历</summary>
+<summary>5 more awards and 4 other contests</summary>
 
-| 赛事 | 奖项 |
+| Contest | Award |
 | --- | --- |
-| 2026 年中国高校计算机大赛—团体程序设计天梯赛（湖北省“华山论剑”组） | 团队三等奖（华农二队） |
-| 2026 年第九届牛客暑期多校训练营 | 三等奖 |
-| 2026 年第九届牛客寒假算法基础集训营 | 二等奖 |
-| 华中农业大学第十五届程序设计竞赛（2026） | 三等奖 |
-| 华中农业大学第十五届程序设计竞赛新生赛（2025） | 二等奖 |
+| 2026 China Collegiate Computing Contest: Group Programming Ladder Tournament (Hubei, Huashan Lunjian Division) | Third Prize, Team Award (HZAU Team 2) |
+| 2026 9th Nowcoder Summer Multi-School Training Camp | Third Prize |
+| 2026 9th Nowcoder Winter Algorithm Foundation Training Camp | Second Prize |
+| 15th Huazhong Agricultural University Programming Contest (2026) | Third Prize |
+| 15th Huazhong Agricultural University Programming Contest, Freshman Division (2025) | Second Prize |
 
-### 其他参赛经历
+### Other contests
 
-- 2026 年 ICPC 国际大学生程序设计竞赛全国邀请赛（沈阳） · **185th**
-- 第 51 届 ICPC 国际大学生程序设计竞赛亚洲区域赛（西安） · **310th**
-- 第 51 届 ICPC 国际大学生程序设计竞赛亚洲区域赛（沈阳） · **291st**
-- 第 12 届 CCPC 中国大学生程序设计竞赛（厦门） · **187th**
+- 2026 ICPC China Shenyang National Invitational Programming Contest · **185th**
+- 51st ICPC Asia Regional Contest (Xi'an) · **310th**
+- 51st ICPC Asia Regional Contest (Shenyang) · **291st**
+- 12th China Collegiate Programming Contest (CCPC), Xiamen Site · **187th**
 
 </details>
 
-## 技术栈
+## 🛠️ Tech stack
 
 <table>
 <!-- 两种语言共用本地徽章，按技术类别对齐。 -->
 <tbody>
 <tr>
-<td valign="middle"><strong>语言</strong></td>
+<td valign="middle"><strong>Languages</strong></td>
 <td>
 <img src="./assets/tech/java.svg" width="96" height="26" alt="Java">
 <img src="./assets/tech/cplusplus.svg" width="96" height="26" alt="C++">
@@ -68,14 +76,14 @@
 </td>
 </tr>
 <tr>
-<td valign="middle"><strong>后端框架</strong></td>
+<td valign="middle"><strong>Backend</strong></td>
 <td>
 <img src="./assets/tech/springboot.svg" width="96" height="26" alt="Spring Boot">
 <img src="./assets/tech/mybatis.svg" width="96" height="26" alt="MyBatis">
 </td>
 </tr>
 <tr>
-<td valign="middle"><strong>数据库与缓存</strong></td>
+<td valign="middle"><strong>Data stores</strong></td>
 <td>
 <img src="./assets/tech/mysql.svg" width="96" height="26" alt="MySQL">
 <img src="./assets/tech/postgresql.svg" width="96" height="26" alt="PostgreSQL">
@@ -84,7 +92,7 @@
 </td>
 </tr>
 <tr>
-<td valign="middle"><strong>前端开发</strong></td>
+<td valign="middle"><strong>Frontend</strong></td>
 <td>
 <img src="./assets/tech/html.svg" width="96" height="26" alt="HTML">
 <img src="./assets/tech/css.svg" width="96" height="26" alt="CSS">
@@ -95,7 +103,7 @@
 </td>
 </tr>
 <tr>
-<td valign="middle"><strong>开发工具</strong></td>
+<td valign="middle"><strong>Tools</strong></td>
 <td>
 <img src="./assets/tech/git.svg" width="96" height="26" alt="Git">
 <img src="./assets/tech/apachemaven.svg" width="96" height="26" alt="Maven">
@@ -106,9 +114,12 @@
 </tbody>
 </table>
 
-## GitHub 贡献记录
+## 📊 GitHub activity
 
 <!-- GitHub Actions 每天更新图中的日期和计数，两种语言共用。 -->
-<img src="./assets/weeks.svg" width="100%" alt="近 49 天的 GitHub 贡献记录">
+<img src="./assets/weeks.svg" width="100%" alt="GitHub contributions over 49 days">
 
-<sub>每天更新，每柱代表 7 天，最右侧为最近 7 天 · <a href="https://github.com/ease2K#year-list-container">查看最新记录</a></sub>
+<sub>Updated daily. Each bar covers 7 days, newest on the right · <a href="https://github.com/ease2K#year-list-container">Live activity</a></sub>
+
+
+<p align="center"><a href="https://eas1ng-ease2k.cn/">Read my blog</a>　🐈‍⬛</p>
