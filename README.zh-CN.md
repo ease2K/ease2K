@@ -30,7 +30,7 @@
 </tr>
 <tr>
 <td><code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code></td>
-<td><code>Spring Boot</code> <code>MySQL</code> <code>WebSocket</code></td>
+<td><code>Spring Boot</code> <code>MySQL</code> <code>WebSocket</code> <code>RabbitMQ</code> <code>Apache Kafka</code></td>
 </tr>
 <tr>
 <td><a href="https://github.com/ease2K/ease2k-blog-springboot-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-blog-public">Node.js 版</a></td>
@@ -93,6 +93,14 @@
 <img src="./assets/tech/postgresql.svg" width="96" height="26" alt="PostgreSQL">
 <img src="./assets/tech/redis.svg" width="96" height="26" alt="Redis">
 <img src="./assets/tech/sqlite.svg" width="96" height="26" alt="SQLite">
+</td>
+</tr>
+<!-- 消息中间件单独分组，便于区分数据库与消息队列。 -->
+<tr>
+<td valign="middle"><strong>消息队列</strong></td>
+<td>
+<img src="./assets/tech/rabbitmq.svg" width="96" height="26" alt="RabbitMQ">
+<img src="./assets/tech/apachekafka.svg" width="96" height="26" alt="Apache Kafka">
 </td>
 </tr>
 <tr>
