@@ -11,9 +11,8 @@
 
 ## 👋 About me
 
-- 🎓 I am a Computer Science and Technology student at HZAU, focused on AI-assisted full-stack application development.
+- 🎓 I am a Computer Science and Technology student at HZAU, focused on AI full-stack development.
 - 🛠️ I build backend services with Spring Boot and MyBatis, and web interfaces with React, Vue and TypeScript.
-- 🧠 I am proficient in using Codex and other AI-assisted development tools to analyze requirements, compare implementation approaches, debug issues and write tests.
 - 🏆 I used to compete in ICPC and CCPC contests with C++, and now document my project practices on my blog.
 
 ## 🚀 Featured projects
