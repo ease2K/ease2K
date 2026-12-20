@@ -20,28 +20,28 @@
 <!-- 按内容分行，简介换行时两侧技术栈和链接仍保持对齐。 -->
 <table>
 <tr>
-<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-blog-springboot-public">ease2k Blog</a></th>
 <th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-Life-public">ease2k-Life</a></th>
+<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-blog-springboot-public">ease2k Blog</a></th>
 </tr>
 <tr>
-<td valign="top">A personal blog migrated from Node.js to Spring Boot, featuring Markdown drafts, full-text search and RSS feeds.</td>
-<td valign="top">Customers go from reviews to checkout with one account. Each store manages its own stock, orders and staff permissions.</td>
+<td valign="top">I brought Review and Takeout together so readers can go from a restaurant review to checkout with one account.<br><br><b>For customers</b> · Browse nearby shops, post photos, comment and claim vouchers. Order on the mobile site, simulate payment and track delivery. Your saved addresses work across stores. Each store has its own cart.<br><br><b>For merchants</b> · Managers control menus, stock, reports and staff permissions for orders, deliveries and refunds. Platform admins manage delivery access and audit changes across stores.<br><br><b>Backend</b> · MySQL views scope reads and writes to each store. Checkout reserves stock in a transaction. Cancellations, rejections and timeouts restore only the reserved quantity.</td>
+<td valign="top">I migrated my blog from Node.js to Spring Boot and kept the React frontend. The editor supports Markdown drafts, images and revision history. Readers can switch languages, search full text or subscribe via RSS.<br><br>The homepage and search index share a snapshot of public posts. When a post goes private, the new snapshot version keeps old search results out of circulation.</td>
 </tr>
 <tr>
-<td><code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code></td>
 <td><code>Spring Boot</code> <code>MySQL</code> <code>Redis</code> <code>React</code> <code>Taro</code></td>
+<td><code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ease2K/ease2k-blog-springboot-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-blog-public">Node.js Version</a></td>
 <td><a href="https://github.com/ease2K/ease2k-Life-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-Life-public/blob/main/GUIDE.md">Guide</a></td>
+<td><a href="https://github.com/ease2K/ease2k-blog-springboot-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-blog-public">Node.js Version</a></td>
 </tr>
 <tr>
 <th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-Review-public">ease2k-Review</a></th>
 <th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-Takeout-public">ease2k-Takeout</a></th>
 </tr>
 <tr>
-<td valign="top">Find nearby shops, share reviews, comment and claim limited vouchers. Regular maintenance has ended. Development continues in ease2k-Life.</td>
-<td valign="top">Order from a single store on mobile web or WeChat. Merchants receive live orders and manage deliveries. Only security and critical fixes continue here. New features go to ease2k-Life.</td>
+<td valign="top"><b>Standalone development has ended.</b> Work continues in ease2k-Life.<br><br>Browse nearby shops with Redis GEO, publish reviews and reply to comments. Lua reserves vouchers and Redis Streams queue orders for processing.</td>
+<td valign="top"><b>Feature development has ended.</b> Only security and critical fixes continue. New features go to ease2k-Life.<br><br>Customers order on mobile web or WeChat. The server checks prices, prevents duplicate orders and alerts merchants over WebSocket.</td>
 </tr>
 <tr>
 <td><code>Spring Boot</code> <code>MySQL</code> <code>Redis</code> <code>Redisson</code> <code>React</code></td>
