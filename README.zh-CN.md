@@ -21,28 +21,28 @@
 <!-- 按内容分行，简介换行时两侧技术栈和链接仍保持对齐。 -->
 <table>
 <tr>
-<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-blog-springboot-public">ease2k Blog</a></th>
 <th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-Life-public">ease2k-Life</a></th>
+<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-blog-springboot-public">ease2k Blog</a></th>
 </tr>
 <tr>
-<td valign="top">个人博客，后端从 Node.js 迁移至 Spring Boot，支持 Markdown 草稿、全文搜索和 RSS 订阅。</td>
-<td valign="top">从探店笔记进入餐厅，用同一账号点餐和查单。各门店独立管理库存、订单与员工权限。</td>
+<td valign="top">我把 Review 的探店社区和 Takeout 的点餐系统整合成一个多门店平台。<br><br><b>探店与点餐</b>　按城市和距离找店，浏览图文笔记、评论点赞、抢限量券。从商铺进入 H5 选餐、模拟支付，再回到点评查单。账号和地址簿跨店共用，购物袋按店保存。<br><br><b>门店与平台</b>　店长管理菜单、库存和报表，按岗位授权接单、配送和退款。平台可启停外卖服务，跨店查阅操作日志。<br><br><b>后端实现</b>　MySQL 视图限制跨店读写。下单时锁定并扣减库存，取消、拒单或超时后按实际预留量回补。</td>
+<td valign="top">我把个人博客从 Node.js 迁到 Spring Boot，保留 React 前端。工作台支持 Markdown 草稿、图片管理和历史版本，读者可以切换中英文、全文搜索或订阅 RSS。<br><br>文章发布后，首页和搜索索引共用同一份公开快照。文章转为私有时，旧搜索缓存随版本切换失效。</td>
 </tr>
 <tr>
-<td><code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code></td>
 <td><code>Spring Boot</code> <code>MySQL</code> <code>Redis</code> <code>React</code> <code>Taro</code></td>
+<td><code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ease2K/ease2k-blog-springboot-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-blog-public">Node.js 版</a></td>
 <td><a href="https://github.com/ease2K/ease2k-Life-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-Life-public/blob/main/GUIDE.md">开发指南</a></td>
+<td><a href="https://github.com/ease2K/ease2k-blog-springboot-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-blog-public">Node.js 版</a></td>
 </tr>
 <tr>
 <th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-Review-public">ease2k-Review</a></th>
 <th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-Takeout-public">ease2k-Takeout</a></th>
 </tr>
 <tr>
-<td valign="top">按城市和距离找店，发布探店笔记、评论和抢券。独立版已停止常规维护，后续开发转至 ease2k-Life。</td>
-<td valign="top">顾客通过 H5 或微信小程序点餐，商家实时接单、处理配送。单店版仅修复安全问题和严重缺陷，新功能转至 ease2k-Life。</td>
+<td valign="top"><b>独立版已停更</b>，后续开发转至 ease2k-Life。<br><br>支持附近找店、图文笔记和评论回复。Redis GEO 查询附近商铺，Lua 预扣优惠券库存，Redis Stream 异步处理订单。</td>
+<td valign="top"><b>单店版已停止功能更新</b>，仅修复安全问题和严重缺陷。新功能转至 ease2k-Life。<br><br>支持多端点餐、服务端核价和防重复下单，通过 WebSocket 实时通知商家。</td>
 </tr>
 <tr>
 <td><code>Spring Boot</code> <code>MySQL</code> <code>Redis</code> <code>Redisson</code> <code>React</code></td>
