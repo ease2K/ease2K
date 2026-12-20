@@ -17,39 +17,127 @@
 
 ## 🚀 Featured projects
 
-<!-- 按内容分行，简介换行时两侧技术栈和链接仍保持对齐。 -->
+### [ease2k-Life](https://github.com/ease2K/ease2k-Life-public)
+
+I combined Review and Takeout into a multi-store platform. Customers can follow a restaurant review to the menu, order a meal and track it with one account.
+
+- **Local discovery**　Browse shops by city and distance, share photo reviews, reply to comments and see who liked a post first.
+- **Flash vouchers**　Lua checks stock and limits each customer to one order per voucher. Redis Streams queues orders after stock is reserved.
+- **Ordering**　Use saved addresses across stores and keep a separate cart at each one. Customize dishes, build a meal, simulate payment and track delivery.
+- **Store operations**　Managers update menus, monitor stock and sales, and assign delivery and refund permissions. Canceled or rejected orders restore only the stock reserved.
+- **Platform controls**　Admins manage store accounts, enable delivery and audit activity across stores. MySQL views restrict merchants to their own data.
+
+`Java` `Spring Boot` `MyBatis-Plus` `MySQL` `Redis` `Redisson` `WebSocket` `React` `TypeScript` `Taro`
+
+[GitHub](https://github.com/ease2K/ease2k-Life-public) · [Developer guide](https://github.com/ease2K/ease2k-Life-public/blob/main/GUIDE.md) · [Project notes](https://eas1ng-ease2k.cn/entry/ease2k-life)
+
+---
+
+### [ease2k Blog](https://github.com/ease2K/ease2k-blog-springboot-public)
+
+I migrated my blog from Node.js to Spring Boot and kept the React frontend. The editor supports Markdown drafts, images and revision history. Readers can switch languages, search full text and subscribe via RSS.
+
+PostgreSQL stores posts and revisions. The homepage, article pages and search index share a public snapshot. Making a post private changes the cache keys used for search.
+
+`Java` `Spring Boot` `MyBatis` `PostgreSQL` `Redis` `Caffeine` `React` `TypeScript` `Nginx`
+
+[GitHub](https://github.com/ease2K/ease2k-blog-springboot-public) · [Live site](https://eas1ng-ease2k.cn/) · [Project notes](https://eas1ng-ease2k.cn/entry/personal-blog) · [Node.js version](https://github.com/ease2K/ease2k-blog-public)
+
+---
+
+### [ease2k-Review](https://github.com/ease2K/ease2k-Review-public)　`Discontinued`
+
+A local review app that uses Redis GEO for nearby shops, sorted sets for likes, and Lua and Redisson to handle concurrent voucher claims.
+
+> Regular maintenance has ended. Development continues in ease2k-Life.
+
+`Java` `Spring Boot` `MyBatis-Plus` `MySQL` `Redis` `Redisson` `React` `TypeScript`
+
+[GitHub](https://github.com/ease2K/ease2k-Review-public) · [Project notes](https://eas1ng-ease2k.cn/entry/ease2k-review)
+
+---
+
+### [ease2k-Takeout](https://github.com/ease2K/ease2k-Takeout-public)　`Maintenance only`
+
+A single-store ordering system for mobile web and WeChat. The server verifies prices and prevents duplicate orders. Merchants receive live alerts, manage deliveries and view sales reports.
+
+> Only security and critical fixes continue here. New features go to ease2k-Life.
+
+`Java` `Spring Boot` `MyBatis` `MySQL` `Redis` `RabbitMQ` `Kafka` `WebSocket` `React` `Taro`
+
+[GitHub](https://github.com/ease2K/ease2k-Takeout-public) · [Project notes](https://eas1ng-ease2k.cn/entry/ease2k-sky-out)
+
+## 🛠️ Tech stack
+
 <table>
 <tr>
-<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-Life-public">ease2k-Life</a></th>
-<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-blog-springboot-public">ease2k Blog</a></th>
+<td><b>Languages</b></td>
+<td>
+<img src="./assets/tech/java.svg" width="96" height="26" alt="Java">
+<img src="./assets/tech/cplusplus.svg" width="96" height="26" alt="C++">
+<img src="./assets/tech/typescript.svg" width="96" height="26" alt="TypeScript">
+<img src="./assets/tech/javascript.svg" width="96" height="26" alt="JavaScript">
+<img src="./assets/tech/python.svg" width="96" height="26" alt="Python">
+<img src="./assets/tech/lua.svg" width="96" height="26" alt="Lua">
+</td>
 </tr>
 <tr>
-<td valign="top">I brought Review and Takeout together so readers can go from a restaurant review to checkout with one account.<br><br><b>For customers</b> · Browse nearby shops, post photos, comment and claim vouchers. Order on the mobile site, simulate payment and track delivery. Your saved addresses work across stores. Each store has its own cart.<br><br><b>For merchants</b> · Managers control menus, stock, reports and staff permissions for orders, deliveries and refunds. Platform admins manage delivery access and audit changes across stores.<br><br><b>Backend</b> · MySQL views scope reads and writes to each store. Checkout reserves stock in a transaction. Cancellations, rejections and timeouts restore only the reserved quantity.</td>
-<td valign="top">I migrated my blog from Node.js to Spring Boot and kept the React frontend. The editor supports Markdown drafts, images and revision history. Readers can switch languages, search full text or subscribe via RSS.<br><br>The homepage and search index share a snapshot of public posts. When a post goes private, the new snapshot version keeps old search results out of circulation.</td>
+<td><b>Backend</b></td>
+<td>
+<img src="./assets/tech/springboot.svg" width="96" height="26" alt="Spring Boot">
+<img src="./assets/tech/spring.svg" width="96" height="26" alt="Spring MVC">
+<img src="./assets/tech/mybatis.svg" width="96" height="26" alt="MyBatis">
+<img src="./assets/tech/mybatis-plus.svg" width="96" height="26" alt="MyBatis-Plus">
+<img src="./assets/tech/springsecurity.svg" width="96" height="26" alt="Spring Security">
+</td>
 </tr>
 <tr>
-<td><code>Spring Boot</code> <code>MySQL</code> <code>Redis</code> <code>React</code> <code>Taro</code></td>
-<td><code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code></td>
+<td><b>Data &amp; caching</b></td>
+<td>
+<img src="./assets/tech/mysql.svg" width="96" height="26" alt="MySQL">
+<img src="./assets/tech/postgresql.svg" width="96" height="26" alt="PostgreSQL">
+<img src="./assets/tech/sqlite.svg" width="96" height="26" alt="SQLite">
+<img src="./assets/tech/redis.svg" width="96" height="26" alt="Redis">
+<img src="./assets/tech/redisson.svg" width="96" height="26" alt="Redisson">
+<img src="./assets/tech/caffeine.svg" width="96" height="26" alt="Caffeine">
+</td>
 </tr>
 <tr>
-<td><a href="https://github.com/ease2K/ease2k-Life-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-Life-public/blob/main/GUIDE.md">Guide</a></td>
-<td><a href="https://github.com/ease2K/ease2k-blog-springboot-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-blog-public">Node.js Version</a></td>
+<td><b>Messaging</b></td>
+<td>
+<img src="./assets/tech/rabbitmq.svg" width="96" height="26" alt="RabbitMQ">
+<img src="./assets/tech/apachekafka.svg" width="96" height="26" alt="Apache Kafka">
+<img src="./assets/tech/redisstreams.svg" width="96" height="26" alt="Redis Streams">
+<img src="./assets/tech/websocket.svg" width="96" height="26" alt="WebSocket">
+</td>
 </tr>
 <tr>
-<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-Review-public">ease2k-Review</a></th>
-<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-Takeout-public">ease2k-Takeout</a></th>
+<td><b>Frontend</b></td>
+<td>
+<img src="./assets/tech/html.svg" width="96" height="26" alt="HTML">
+<img src="./assets/tech/css.svg" width="96" height="26" alt="CSS">
+<img src="./assets/tech/react.svg" width="96" height="26" alt="React">
+<img src="./assets/tech/vuedotjs.svg" width="96" height="26" alt="Vue.js">
+<img src="./assets/tech/vite.svg" width="96" height="26" alt="Vite">
+<img src="./assets/tech/tailwindcss.svg" width="96" height="26" alt="Tailwind CSS">
+</td>
 </tr>
 <tr>
-<td valign="top"><b>Standalone development has ended.</b> Work continues in ease2k-Life.<br><br>Browse nearby shops with Redis GEO, publish reviews and reply to comments. Lua reserves vouchers and Redis Streams queue orders for processing.</td>
-<td valign="top"><b>Feature development has ended.</b> Only security and critical fixes continue. New features go to ease2k-Life.<br><br>Customers order on mobile web or WeChat. The server checks prices, prevents duplicate orders and alerts merchants over WebSocket.</td>
+<td><b>Cross-platform</b></td>
+<td>
+<img src="./assets/tech/taro.svg" width="96" height="26" alt="Taro">
+<img src="./assets/tech/uni-app.svg" width="96" height="26" alt="uni-app">
+<img src="./assets/tech/wechat.svg" width="96" height="26" alt="WeChat Mini Programs">
+</td>
 </tr>
 <tr>
-<td><code>Spring Boot</code> <code>MySQL</code> <code>Redis</code> <code>Redisson</code> <code>React</code></td>
-<td><code>Spring Boot</code> <code>MySQL</code> <code>WebSocket</code> <code>React</code> <code>Taro</code></td>
-</tr>
-<tr>
-<td><a href="https://github.com/ease2K/ease2k-Review-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-Review-public/blob/main/backend/api/ease2k-review.openapi.yaml">OpenAPI</a></td>
-<td><a href="https://github.com/ease2K/ease2k-Takeout-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-Takeout-public/tree/main/api">OpenAPI</a></td>
+<td><b>Deployment &amp; operations</b></td>
+<td>
+<img src="./assets/tech/linux.svg" width="96" height="26" alt="Linux">
+<img src="./assets/tech/docker.svg" width="96" height="26" alt="Docker">
+<img src="./assets/tech/nginx.svg" width="96" height="26" alt="Nginx">
+<img src="./assets/tech/githubactions.svg" width="96" height="26" alt="GitHub Actions">
+</td>
 </tr>
 </table>
 
@@ -79,67 +167,6 @@
 - 12th China Collegiate Programming Contest (CCPC), Xiamen Site · **187th**
 
 </details>
-
-## 🛠️ Tech stack
-
-<table>
-<!-- 两种语言共用本地徽章，按技术类别对齐。 -->
-<tbody>
-<tr>
-<td valign="middle"><strong>Languages</strong></td>
-<td>
-<img src="./assets/tech/java.svg" width="96" height="26" alt="Java">
-<img src="./assets/tech/cplusplus.svg" width="96" height="26" alt="C++">
-<img src="./assets/tech/typescript.svg" width="96" height="26" alt="TypeScript">
-<img src="./assets/tech/javascript.svg" width="96" height="26" alt="JavaScript">
-</td>
-</tr>
-<tr>
-<td valign="middle"><strong>Backend</strong></td>
-<td>
-<img src="./assets/tech/springboot.svg" width="96" height="26" alt="Spring Boot">
-<img src="./assets/tech/mybatis.svg" width="96" height="26" alt="MyBatis">
-</td>
-</tr>
-<tr>
-<td valign="middle"><strong>Data stores</strong></td>
-<td>
-<img src="./assets/tech/mysql.svg" width="96" height="26" alt="MySQL">
-<img src="./assets/tech/postgresql.svg" width="96" height="26" alt="PostgreSQL">
-<img src="./assets/tech/redis.svg" width="96" height="26" alt="Redis">
-<img src="./assets/tech/sqlite.svg" width="96" height="26" alt="SQLite">
-</td>
-</tr>
-<!-- 消息中间件单独分组，便于区分数据库与消息队列。 -->
-<tr>
-<td valign="middle"><strong>Messaging</strong></td>
-<td>
-<img src="./assets/tech/rabbitmq.svg" width="96" height="26" alt="RabbitMQ">
-<img src="./assets/tech/apachekafka.svg" width="96" height="26" alt="Apache Kafka">
-</td>
-</tr>
-<tr>
-<td valign="middle"><strong>Frontend</strong></td>
-<td>
-<img src="./assets/tech/html.svg" width="96" height="26" alt="HTML">
-<img src="./assets/tech/css.svg" width="96" height="26" alt="CSS">
-<img src="./assets/tech/react.svg" width="96" height="26" alt="React">
-<img src="./assets/tech/vuedotjs.svg" width="96" height="26" alt="Vue.js">
-<img src="./assets/tech/vite.svg" width="96" height="26" alt="Vite">
-<img src="./assets/tech/uni-app.svg" width="96" height="26" alt="uni-app">
-</td>
-</tr>
-<tr>
-<td valign="middle"><strong>Tools</strong></td>
-<td>
-<img src="./assets/tech/git.svg" width="96" height="26" alt="Git">
-<img src="./assets/tech/apachemaven.svg" width="96" height="26" alt="Maven">
-<img src="./assets/tech/nginx.svg" width="96" height="26" alt="Nginx">
-<img src="./assets/tech/codex.svg" width="96" height="26" alt="Codex">
-</td>
-</tr>
-</tbody>
-</table>
 
 ## 📊 GitHub activity
 
