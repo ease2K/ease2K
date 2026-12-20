@@ -36,6 +36,22 @@
 <td><a href="https://github.com/ease2K/ease2k-blog-springboot-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-blog-public">Node.js 版</a></td>
 <td><a href="https://github.com/ease2K/ease2k-Life-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-Life-public/blob/main/GUIDE.md">开发指南</a></td>
 </tr>
+<tr>
+<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-Review-public">ease2k-Review</a></th>
+<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-Takeout-public">ease2k-Takeout</a></th>
+</tr>
+<tr>
+<td valign="top">按城市和距离找店，发布探店笔记、评论和抢券。独立版已停止常规维护，后续开发转至 ease2k-Life。</td>
+<td valign="top">顾客通过 H5 或微信小程序点餐，商家实时接单、处理配送。单店版仅修复安全问题和严重缺陷，新功能转至 ease2k-Life。</td>
+</tr>
+<tr>
+<td><code>Spring Boot</code> <code>MySQL</code> <code>Redis</code> <code>Redisson</code> <code>React</code></td>
+<td><code>Spring Boot</code> <code>MySQL</code> <code>WebSocket</code> <code>React</code> <code>Taro</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/ease2K/ease2k-Review-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-Review-public/blob/main/backend/api/ease2k-review.openapi.yaml">OpenAPI</a></td>
+<td><a href="https://github.com/ease2K/ease2k-Takeout-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-Takeout-public/tree/main/api">OpenAPI</a></td>
+</tr>
 </table>
 
 ## 🏆 算法竞赛

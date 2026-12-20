@@ -36,6 +36,22 @@
 <td><a href="https://github.com/ease2K/ease2k-blog-springboot-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-blog-public">Node.js Version</a></td>
 <td><a href="https://github.com/ease2K/ease2k-Life-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-Life-public/blob/main/GUIDE.md">Guide</a></td>
 </tr>
+<tr>
+<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-Review-public">ease2k-Review</a></th>
+<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-Takeout-public">ease2k-Takeout</a></th>
+</tr>
+<tr>
+<td valign="top">Find nearby shops, share reviews, comment and claim limited vouchers. Regular maintenance has ended. Development continues in ease2k-Life.</td>
+<td valign="top">Order from a single store on mobile web or WeChat. Merchants receive live orders and manage deliveries. Only security and critical fixes continue here. New features go to ease2k-Life.</td>
+</tr>
+<tr>
+<td><code>Spring Boot</code> <code>MySQL</code> <code>Redis</code> <code>Redisson</code> <code>React</code></td>
+<td><code>Spring Boot</code> <code>MySQL</code> <code>WebSocket</code> <code>React</code> <code>Taro</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/ease2K/ease2k-Review-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-Review-public/blob/main/backend/api/ease2k-review.openapi.yaml">OpenAPI</a></td>
+<td><a href="https://github.com/ease2K/ease2k-Takeout-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-Takeout-public/tree/main/api">OpenAPI</a></td>
+</tr>
 </table>
 
 ## 🏆 Competitive programming
