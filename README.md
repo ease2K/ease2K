@@ -1,7 +1,7 @@
 <!-- 横幅和身份文字分开，便于双语切换。 -->
 <img src="./assets/header.svg" width="100%" alt="Hi, I’m ease2K">
 
-<p align="center"><b>AI Full-Stack Developer</b>　·　Former Competitive Programmer</p>
+<p align="center"><b>Java Backend Developer</b>　·　Former Competitive Programmer</p>
 
 <p align="center">📍 Wuhan & Tianjin, China</p>
 
@@ -11,32 +11,23 @@
 
 ## 👋 About me
 
-- 🎓 I am a Computer Science and Technology student at HZAU, focused on AI full-stack development.
-- 🛠️ I build backend services with Spring Boot and MyBatis, and web interfaces with React, Vue and TypeScript.
-- 🧠 I am proficient in using Codex and other AI-assisted development tools to analyze requirements, compare implementation approaches, debug issues and write tests.
-- 🏆 I used to compete in ICPC and CCPC contests with C++, and now document my project practices on my blog.
+I study computer science at Huazhong Agricultural University. I used to compete in ICPC and CCPC with C++. These days I write Java backends and build interfaces with React and TypeScript.
+
+My current project is **ease2k-Life**. Connecting a single-store ordering app to a restaurant review site raised a question I enjoy working on. How can customers use one account across stores while each merchant sees only their own orders? I use Codex to explore edge cases and write tests, and share design decisions on [my blog](https://eas1ng-ease2k.cn/).
 
 ## 🚀 Featured projects
 
-<!-- 按内容分行，简介换行时两侧技术栈和链接仍保持对齐。 -->
-<table>
-<tr>
-<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-blog-springboot-public">ease2k Blog</a></th>
-<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-Takeout-public">ease2k-Takeout</a></th>
-</tr>
-<tr>
-<td valign="top">A personal blog migrated from Node.js to Spring Boot, featuring Markdown drafts, full-text search and RSS feeds.</td>
-<td valign="top">A full-stack food ordering platform featuring duplicate order prevention, simulated payments and real-time order notifications.</td>
-</tr>
-<tr>
-<td><code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code></td>
-<td><code>Spring Boot</code> <code>MySQL</code> <code>WebSocket</code> <code>RabbitMQ</code> <code>Apache Kafka</code></td>
-</tr>
-<tr>
-<td><a href="https://github.com/ease2K/ease2k-blog-springboot-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-blog-public">Node.js Version</a></td>
-<td><a href="https://github.com/ease2K/ease2k-Takeout-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-Takeout-public/tree/main/api">OpenAPI</a></td>
-</tr>
-</table>
+### [ease2k-Life](https://github.com/ease2K/ease2k-Life-public)
+
+Readers can go from a restaurant review to checkout and track the order with one account. Reviews and ordering run in one Spring Boot process with separate databases and transactions. MySQL views scope merchant reads and writes to the current store.
+
+[Run locally](https://github.com/ease2K/ease2k-Life-public#快速开始) · [Developer guide](https://github.com/ease2K/ease2k-Life-public/blob/main/GUIDE.md) · [Single-store Takeout](https://github.com/ease2K/ease2k-Takeout-public)
+
+### [ease2k Blog](https://github.com/ease2K/ease2k-blog-springboot-public)
+
+I moved my blog from Node.js to Spring Boot and kept the React frontend. PostgreSQL stores drafts and revisions. After publication, the homepage and full-text search draw from the same snapshot of public posts.
+
+[Read the blog](https://eas1ng-ease2k.cn/) · [Project notes](https://eas1ng-ease2k.cn/entry/personal-blog) · [Node.js version](https://github.com/ease2K/ease2k-blog-public)
 
 ## 🏆 Competitive programming
 

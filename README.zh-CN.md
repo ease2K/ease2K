@@ -1,7 +1,7 @@
 <!-- 横幅和身份文字分开，便于双语切换。 -->
 <img src="./assets/header.svg" width="100%" alt="Hi, I’m ease2K">
 
-<p align="center"><b>AI 全栈开发者</b>　·　曾是算法竞赛选手</p>
+<p align="center"><b>Java 后端开发者</b>　·　曾是算法竞赛选手</p>
 
 <p align="center">📍 Wuhan & Tianjin, China</p>
 
@@ -11,32 +11,23 @@
 
 ## 👋 关于我
 
-- 🎓 我是华中农业大学计算机科学与技术专业学生，专注于 AI 全栈开发。
-- 🛠️ 我使用 Spring Boot 和 MyBatis 开发后端服务，使用 React、Vue 和 TypeScript 构建前端界面。
-- 🧠 我熟练使用 Codex 等 AI 辅助开发工具进行需求分析、方案比较、问题排查和测试编写。
-- 🏆 我曾使用 C++ 参加 ICPC 和 CCPC 竞赛，目前在个人博客中记录项目实践。
+我在华中农业大学读计算机科学与技术。以前和队友用 C++ 打 ICPC 和 CCPC，现在主要用 Java 写后端，也用 React 和 TypeScript 做界面。
+
+最近在做 **ease2k-Life**。把单店外卖接到点评网站后，我开始研究一个问题：顾客可以带着同一个账号逛不同的店，怎样让每家店只能处理自己的订单？我用 Codex 辅助梳理边界条件、编写测试，把设计取舍记在[博客](https://eas1ng-ease2k.cn/)里。
 
 ## 🚀 精选项目
 
-<!-- 按内容分行，简介换行时两侧技术栈和链接仍保持对齐。 -->
-<table>
-<tr>
-<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-blog-springboot-public">ease2k Blog</a></th>
-<th width="50%" align="left"><a href="https://github.com/ease2K/ease2k-Takeout-public">ease2k-Takeout</a></th>
-</tr>
-<tr>
-<td valign="top">个人博客，后端从 Node.js 迁移至 Spring Boot，支持 Markdown 草稿、全文搜索和 RSS 订阅。</td>
-<td valign="top">全栈外卖平台，支持防重复下单、模拟支付和实时来单提醒。</td>
-</tr>
-<tr>
-<td><code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code></td>
-<td><code>Spring Boot</code> <code>MySQL</code> <code>WebSocket</code> <code>RabbitMQ</code> <code>Apache Kafka</code></td>
-</tr>
-<tr>
-<td><a href="https://github.com/ease2K/ease2k-blog-springboot-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-blog-public">Node.js 版</a></td>
-<td><a href="https://github.com/ease2K/ease2k-Takeout-public#readme">README</a> · <a href="https://github.com/ease2K/ease2k-Takeout-public/tree/main/api">OpenAPI</a></td>
-</tr>
-</table>
+### [ease2k-Life](https://github.com/ease2K/ease2k-Life-public)
+
+从探店笔记进入餐厅，用同一个账号点餐、查单。点评和外卖在同一个 Spring Boot 进程中运行，各自管理数据库和事务。门店上下文和 MySQL 视图一起限制商家能读写的数据。
+
+[体验一笔订单](https://github.com/ease2K/ease2k-Life-public#体验一笔订单) · [开发指南](https://github.com/ease2K/ease2k-Life-public/blob/main/GUIDE.md) · [单店版 Takeout](https://github.com/ease2K/ease2k-Takeout-public)
+
+### [ease2k Blog](https://github.com/ease2K/ease2k-blog-springboot-public)
+
+我把博客从 Node.js 迁到 Spring Boot，保留了 React 前端。工作台用 PostgreSQL 保存草稿和历史版本。文章发布后，首页和全文搜索从同一份公开内容快照读取数据。
+
+[阅读博客](https://eas1ng-ease2k.cn/) · [项目手记](https://eas1ng-ease2k.cn/entry/personal-blog) · [Node.js 旧版](https://github.com/ease2K/ease2k-blog-public)
 
 ## 🏆 算法竞赛
 
