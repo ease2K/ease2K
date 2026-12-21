@@ -22,11 +22,11 @@
 
 I combined Review and Takeout into a multi-store platform. Customers can follow a restaurant review to the menu, order a meal and track it with one account.
 
-- **Local discovery**　Browse shops by city and distance, share photo reviews, reply to comments and see who liked a post first.
-- **Flash vouchers**　Lua checks stock and limits each customer to one order per voucher. Redis Streams queues orders after stock is reserved.
-- **Ordering**　Use saved addresses across stores and keep a separate cart at each one. Customize dishes, build a meal, simulate payment and track delivery.
-- **Store operations**　Managers update menus, monitor stock and sales, and assign delivery and refund permissions. Canceled or rejected orders restore only the stock reserved.
-- **Platform controls**　Admins manage store accounts, enable delivery and audit activity across stores. MySQL views restrict merchants to their own data.
+- **Merchant isolation**　MySQL views limit each merchant to its own data. Store managers assign permissions for order handling, delivery and refunds.
+- **Flash sales**　A Redis Lua script atomically checks the one-per-customer limit and reserves stock. Workers process voucher orders asynchronously via Redis Streams.
+- **Stock recovery**　Canceled or rejected orders release only the quantities reserved. Repeated requests cannot restore stock twice.
+- **Delivery vouchers**　Customers claim vouchers in Review and use them in Takeout. The system locks a voucher at checkout, redeems it on payment and returns it on eligible cancellations.
+- **Architecture and tests**　Review and Takeout run in one Spring Boot process with separate local transactions. Integration tests cover cross-store access, concurrent stock updates and cancellations.
 
 `Java` `Spring Boot` `MyBatis-Plus` `MySQL` `Redis` `Redisson` `WebSocket` `React` `TypeScript` `Taro`
 
