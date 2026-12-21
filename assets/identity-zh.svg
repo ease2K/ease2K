@@ -1,67 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="24" viewBox="0 0 320 24" lang="zh">
   <title>AI 全栈开发者 · 曾是算法竞赛选手</title>
   <style>
-    text { fill: #24292f; font: 16px monospace; }
-    .first text { font-weight: bold; }
+    text { fill: #24292f; font: 16px monospace; white-space: pre; }
     .cursor { fill: #245acf; }
-    .loop { display: none; }
     @media (prefers-color-scheme: dark) {
       text { fill: #e6edf3; }
       .cursor { fill: #91caff; }
     }
-    /* 两段各占半个周期，光标与裁剪边界逐格同步，外层反向移动一半以保持居中。 */
+    /* 裁剪边界与光标同步，前 2 秒打字，完整保留 8 秒后直接重播。 */
     @media (prefers-reduced-motion: no-preference) {
-      .still { display: none; }
-      .loop { display: inline; }
-      .first { animation: firstCenter 10s linear infinite; }
-      .second { animation: secondCenter 10s linear infinite; }
-      .edge1 { animation: firstEdge 10s linear infinite; }
-      .edge2 { animation: secondEdge 10s linear infinite; }
+      .edge { animation: type 10s linear infinite; }
       .cursor { animation: blink 1s step-end infinite; }
-      .first .cursor { animation-name: blink, firstTurn; animation-duration: 1s, 10s; }
-      .second .cursor { animation-name: blink, secondTurn; animation-duration: 1s, 10s; }
     }
     @keyframes blink { 0% { opacity: 1; } 55%, 100% { opacity: 0; } }
-    @keyframes firstTurn { 0%, 49.99% { visibility: visible; } 50%, 100% { visibility: hidden; } }
-    @keyframes secondTurn { 0%, 49.99% { visibility: hidden; } 50%, 100% { visibility: visible; } }
-    @keyframes firstEdge {
-      0%, 2% { transform: translateX(0px); animation-timing-function: steps(3); }
-      8% { transform: translateX(24px); animation-timing-function: steps(5); }
-      20%, 38% { transform: translateX(104px); animation-timing-function: steps(5, start); }
-      45% { transform: translateX(24px); animation-timing-function: steps(3, start); }
-      49%, 100% { transform: translateX(0px); }
-    }
-    @keyframes firstCenter {
-      0%, 2% { transform: translateX(-0px); animation-timing-function: steps(3); }
-      8% { transform: translateX(-12px); animation-timing-function: steps(5); }
-      20%, 38% { transform: translateX(-52px); animation-timing-function: steps(5, start); }
-      45% { transform: translateX(-12px); animation-timing-function: steps(3, start); }
-      49%, 100% { transform: translateX(-0px); }
-    }
-    @keyframes secondEdge {
-      0%, 52% { transform: translateX(0px); animation-timing-function: steps(8); }
-      70%, 88% { transform: translateX(128px); animation-timing-function: steps(8, start); }
-      99%, 100% { transform: translateX(0px); }
-    }
-    @keyframes secondCenter {
-      0%, 52% { transform: translateX(-0px); animation-timing-function: steps(8); }
-      70%, 88% { transform: translateX(-64px); animation-timing-function: steps(8, start); }
-      99%, 100% { transform: translateX(-0px); }
+    @keyframes type {
+      0% { transform: translateX(0); animation-timing-function: steps(3); }
+      3% { transform: translateX(24px); animation-timing-function: steps(5); }
+      8% { transform: translateX(104px); animation-timing-function: steps(3); }
+      11% { transform: translateX(128px); animation-timing-function: steps(8); }
+      20%, 100% { transform: translateX(256px); }
     }
   </style>
   <defs>
-    <clipPath id="a"><rect class="edge1" x="-320" width="320" height="24"/></clipPath>
-    <clipPath id="b"><rect class="edge2" x="-320" width="320" height="24"/></clipPath>
+    <clipPath id="reveal"><rect class="edge" transform="translate(256 0)" x="-256" width="256" height="24"/></clipPath>
   </defs>
-  <text class="still" x="160" y="18" text-anchor="middle" textLength="260" lengthAdjust="spacingAndGlyphs" style="font-size:16px">AI 全栈开发者 · 曾是算法竞赛选手</text>
-  <g class="loop" transform="translate(156 0)">
-    <g class="first">
-      <text y="18" clip-path="url(#a)" textLength="104" lengthAdjust="spacingAndGlyphs">AI 全栈开发者</text>
-      <g class="edge1"><rect class="cursor" x="1" y="20" width="8" height="2"/></g>
+  <g transform="translate(27 0)">
+    <g clip-path="url(#reveal)">
+      <text x="0" y="18" textLength="24" lengthAdjust="spacingAndGlyphs">AI </text>
+      <text x="24" y="18" textLength="80" lengthAdjust="spacingAndGlyphs">全栈开发者</text>
+      <text x="104" y="18" textLength="24" lengthAdjust="spacingAndGlyphs"> · </text>
+      <text x="128" y="18" textLength="128" lengthAdjust="spacingAndGlyphs">曾是算法竞赛选手</text>
     </g>
-    <g class="second">
-      <text y="18" clip-path="url(#b)" textLength="128" lengthAdjust="spacingAndGlyphs">曾是算法竞赛选手</text>
-      <g class="edge2"><rect class="cursor" x="1" y="20" width="8" height="2"/></g>
-    </g>
+    <g class="edge" transform="translate(256 0)"><rect class="cursor" x="1" y="20" width="8" height="2"/></g>
   </g>
 </svg>

@@ -1,7 +1,7 @@
 <!-- 横幅和身份文字分开，便于双语切换。 -->
 <img src="./assets/header.svg" width="100%" alt="Hi, I’m ease2K">
 
-<p align="center"><img src="./assets/identity-en.svg" width="320" alt="AI Full-Stack Developer　·　Former Competitive Programmer"></p>
+<p align="center"><img src="./assets/identity-en.svg" width="512" alt="AI Full-Stack Developer　·　Former Competitive Programmer"></p>
 
 <p align="center">📍 Wuhan & Tianjin, China</p>
 
