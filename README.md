@@ -22,11 +22,16 @@
 
 I combined Review and Takeout into a multi-store platform. Customers can follow a restaurant review to the menu, order a meal and track it with one account.
 
+<details>
+<summary><strong>Implementation and tests</strong></summary>
+
 - **Merchant isolation**　MySQL views limit each merchant to its own data. Store managers assign permissions for order handling, delivery and refunds.
 - **Flash sales**　A Redis Lua script atomically checks the one-per-customer limit and reserves stock. Workers process voucher orders asynchronously via Redis Streams.
 - **Stock recovery**　Canceled or rejected orders release only the quantities reserved. Repeated requests cannot restore stock twice.
 - **Delivery vouchers**　Customers claim vouchers in Review and use them in Takeout. The system locks a voucher at checkout, redeems it on payment and returns it on eligible cancellations.
 - **Architecture and tests**　Review and Takeout run in one Spring Boot process with separate local transactions. Integration tests cover cross-store access, concurrent stock updates and cancellations.
+
+</details>
 
 `Java` `Spring Boot` `MyBatis-Plus` `MySQL` `Redis` `Redisson` `WebSocket` `React` `TypeScript` `Taro`
 
@@ -45,6 +50,9 @@ PostgreSQL stores posts and revisions. The homepage, article pages and search in
 [GitHub](https://github.com/ease2K/ease2k-blog-springboot-public) · [Live site](https://eas1ng-ease2k.cn/) · [Project notes](https://eas1ng-ease2k.cn/entry/personal-blog) · [Node.js version](https://github.com/ease2K/ease2k-blog-public)
 
 ---
+
+<details>
+<summary><strong>Earlier projects · ease2k-Review and ease2k-Takeout</strong></summary>
 
 ### [ease2k-Review](https://github.com/ease2K/ease2k-Review-public)　`Discontinued`
 
@@ -67,6 +75,8 @@ A single-store ordering system for mobile web and WeChat. The server verifies pr
 `Java` `Spring Boot` `MyBatis` `MySQL` `Redis` `RabbitMQ` `Kafka` `WebSocket` `React` `Taro`
 
 [GitHub](https://github.com/ease2K/ease2k-Takeout-public) · [Project notes](https://eas1ng-ease2k.cn/entry/ease2k-sky-out)
+
+</details>
 
 ## 🛠️ Tech stack
 
