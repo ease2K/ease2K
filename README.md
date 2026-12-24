@@ -20,6 +20,8 @@
 
 ### [ease2k-Life](https://github.com/ease2K/ease2k-Life-public)
 
+<p align="center"><a href="https://github.com/ease2K/ease2k-Life-public"><img src="./assets/project-life-en.svg" width="100%" alt="ease2k-Life project summary"></a></p>
+
 I combined Review and Takeout into a multi-store platform. Customers can follow a restaurant review to the menu, order a meal and track it with one account.
 
 <details>
@@ -40,6 +42,8 @@ I combined Review and Takeout into a multi-store platform. Customers can follow 
 ---
 
 ### [ease2k Blog](https://github.com/ease2K/ease2k-blog-springboot-public)
+
+<p align="center"><a href="https://github.com/ease2K/ease2k-blog-springboot-public"><img src="./assets/project-blog-en.svg" width="100%" alt="ease2k Blog project summary"></a></p>
 
 I migrated my blog from Node.js to Spring Boot and kept the React frontend. The editor supports Markdown drafts, images and revision history. Readers can switch languages, search full text and subscribe via RSS.
 

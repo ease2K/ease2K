@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img" aria-labelledby="title description">
+<title id="title">ease2k Blog · Bilingual publishing and project journal</title><desc id="description">Markdown editing, full-text search and reading progress. Technologies: Java · PostgreSQL · React · Redis.</desc>
+<rect width="900" height="180" rx="16" fill="#151c46"/><rect x="1" y="1" width="898" height="178" rx="15" fill="none" stroke="#414b83"/>
+<rect x="0" y="22" width="5" height="136" rx="2" fill="#85dcff"/>
+<text x="30" y="53" fill="#ffffff" font-family="Arial,sans-serif" font-size="25" font-weight="700">ease2k Blog</text>
+<text x="868" y="48" fill="#85dcff" font-family="Arial,sans-serif" font-size="12" text-anchor="end">ONLINE</text>
+<text x="30" y="87" fill="#becaff" font-family="Arial,sans-serif" font-size="17" font-weight="600">Bilingual publishing and project journal</text>
+<text x="30" y="116" fill="#dce3ff" font-family="Arial,sans-serif" font-size="14">Markdown editing, full-text search and reading progress.</text>
+<text x="30" y="151" fill="#9ca8da" font-family="Arial,sans-serif" font-size="13">Java · PostgreSQL · React · Redis</text>
+</svg>

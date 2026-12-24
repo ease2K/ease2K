@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img" aria-labelledby="title description">
+<title id="title">ease2k-Life · 多门店本地生活平台</title><desc id="description">探店笔记连接菜单、下单与配送进度。 Technologies: Java · Spring Boot · Redis · React · Taro.</desc>
+<rect width="900" height="180" rx="16" fill="#151c46"/><rect x="1" y="1" width="898" height="178" rx="15" fill="none" stroke="#414b83"/>
+<rect x="0" y="22" width="5" height="136" rx="2" fill="#85dcff"/>
+<text x="30" y="53" fill="#ffffff" font-family="Arial,sans-serif" font-size="25" font-weight="700">ease2k-Life</text>
+<text x="868" y="48" fill="#85dcff" font-family="Arial,sans-serif" font-size="12" text-anchor="end">持续开发</text>
+<text x="30" y="87" fill="#becaff" font-family="Arial,sans-serif" font-size="17" font-weight="600">多门店本地生活平台</text>
+<text x="30" y="116" fill="#dce3ff" font-family="Arial,sans-serif" font-size="14">探店笔记连接菜单、下单与配送进度。</text>
+<text x="30" y="151" fill="#9ca8da" font-family="Arial,sans-serif" font-size="13">Java · Spring Boot · Redis · React · Taro</text>
+</svg>
