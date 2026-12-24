@@ -20,6 +20,8 @@
 
 ### [ease2k-Life](https://github.com/ease2K/ease2k-Life-public)
 
+<p align="center"><a href="https://github.com/ease2K/ease2k-Life-public"><img src="./assets/project-life-zh.svg" width="100%" alt="ease2k-Life 项目摘要"></a></p>
+
 多商户本地生活平台。我把 Review 的探店社区和 Takeout 的点餐系统整合起来，让顾客用同一个账号从探店笔记进入餐厅、点餐和查单。
 
 <details>
@@ -40,6 +42,8 @@
 ---
 
 ### [ease2k Blog](https://github.com/ease2K/ease2k-blog-springboot-public)
+
+<p align="center"><a href="https://github.com/ease2K/ease2k-blog-springboot-public"><img src="./assets/project-blog-zh.svg" width="100%" alt="ease2k Blog 项目摘要"></a></p>
 
 我把个人博客的后端从 Node.js 迁到 Spring Boot，保留了 React 前端。工作台支持 Markdown 草稿、图片管理和版本历史，读者可以切换中英文、全文搜索或订阅 RSS。
 
