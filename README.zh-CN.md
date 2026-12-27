@@ -35,7 +35,7 @@
 
 </details>
 
-`Java` `Spring Boot` `MyBatis-Plus` `MySQL` `Redis` `Redisson` `WebSocket` `React` `TypeScript` `Taro`
+`Java` `Spring Boot` `MyBatis-Plus` `MySQL` `Redis` `Redisson` `WebSocket` `React` `TypeScript`
 
 [GitHub](https://github.com/ease2K/ease2k-Life-public) · [开发指南](https://github.com/ease2K/ease2k-Life-public/blob/main/GUIDE.md) · [项目介绍](https://eas1ng-ease2k.cn/entry/ease2k-life)
 

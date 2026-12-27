@@ -34,7 +34,7 @@ I combined Review and Takeout into a multi-store platform. Customers can follow 
 
 </details>
 
-`Java` `Spring Boot` `MyBatis-Plus` `MySQL` `Redis` `Redisson` `WebSocket` `React` `TypeScript` `Taro`
+`Java` `Spring Boot` `MyBatis-Plus` `MySQL` `Redis` `Redisson` `WebSocket` `React` `TypeScript`
 
 [GitHub](https://github.com/ease2K/ease2k-Life-public) · [Developer guide](https://github.com/ease2K/ease2k-Life-public/blob/main/GUIDE.md) · [Project notes](https://eas1ng-ease2k.cn/entry/ease2k-life)
 
