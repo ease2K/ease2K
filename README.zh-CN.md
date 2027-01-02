@@ -18,24 +18,26 @@
 
 ## 🚀 精选项目
 
-### [ease2k-Life](https://github.com/ease2K/ease2k-Life-public)
+### [ease2k-Life](https://github.com/ease2K/ease2k-Life-public)　`维护模式`
 
 <p align="center"><a href="https://github.com/ease2K/ease2k-Life-public"><img src="./assets/project-life-zh.svg" width="100%" alt="ease2k-Life 项目摘要"></a></p>
 
-多商户本地生活平台。我把 Review 的探店社区和 Takeout 的点餐系统整合起来，让顾客用同一个账号从探店笔记进入餐厅、点餐和查单。
+多商户本地生活平台，整合探店点评、商家入驻与门店外卖配送，前端由五端 React 19 + Vite 8 应用组成（点评网站、点餐 H5、商家后台、平台后台、骑手端）。顾客用同一账号即可浏览笔记、领券核销、点餐查单与申请退款申诉。
+
+> 已发布 `v1.0.0` 并转入维护模式，后续仅做缺陷修复、安全补丁与文档维护。
 
 <details>
 <summary><strong>技术实现与测试</strong></summary>
 
-- **商户隔离**　MySQL 视图将商家的读写范围限定在本店。店长按岗位分配接单、配送和退款权限。
-- **优惠券秒杀**　Redis Lua 脚本原子执行限购校验和库存预扣，确保每人每券限购一单。后台通过 Redis Streams 异步处理订单。
-- **库存回补**　取消或拒单时，系统只回补该订单实际预留的库存，并通过幂等校验防止重复回补。
-- **跨业务用券**　顾客在点评端领取外卖满减券，在点餐端使用。下单时锁券，支付后核销，取消订单时按规则返券。
-- **架构与测试**　点评和外卖模块在同一 Spring Boot 进程中运行，各自管理本地事务。集成测试覆盖跨店访问、并发扣库存和取消回补。
+- **分步入驻与商户隔离**　商铺入驻审核与外卖开通审核分离；MySQL 视图将商家读写限定在本店，店长按岗位分配接单、配送、退款与到店券核销权限。
+- **到店券秒杀与跨业务用券**　Redis Lua 脚本原子校验限购并预扣库存，Redis Streams 异步创建秒杀订单；到店券支持动态核销码、取消与退款，外卖满减券支持结算锁券、支付核销与取消返券。
+- **本店骑手配送与库存回补**　店长配置员工配送区域与接单上限，骑手在独立骑手端上线接单、取餐与送达；取消或拒单时按实际预留量幂等回补库存，退款遭拒支持向平台申诉。
+- **平台治理与经营分析**　平台后台负责入驻/外卖审核、内容举报治理、用户管理、跨店操作审计，以及支持区间对比和 CSV 导出的经营报表。
+- **架构与测试**　点评与外卖在同一 Spring Boot 4.2（Java 21）进程中运行，各自管理本地事务并通过异步 Outbox 表与共享 Redis 协作；集成测试覆盖跨店隔离、到店券交易、并发库存与履约链路。
 
 </details>
 
-`Java` `Spring Boot` `MyBatis-Plus` `MySQL` `Redis` `Redisson` `WebSocket` `React` `TypeScript`
+`Java` `Spring Boot` `MyBatis-Plus` `MySQL` `Redis` `Redisson` `WebSocket` `React` `TypeScript` `Vite`
 
 [GitHub](https://github.com/ease2K/ease2k-Life-public) · [开发指南](https://github.com/ease2K/ease2k-Life-public/blob/main/GUIDE.md) · [项目介绍](https://eas1ng-ease2k.cn/entry/ease2k-life)
 
