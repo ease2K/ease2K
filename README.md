@@ -18,24 +18,26 @@
 
 ## 🚀 Featured projects
 
-### [ease2k-Life](https://github.com/ease2K/ease2k-Life-public)
+### [ease2k-Life](https://github.com/ease2K/ease2k-Life-public)　`Maintenance`
 
 <p align="center"><a href="https://github.com/ease2K/ease2k-Life-public"><img src="./assets/project-life-en.svg" width="100%" alt="ease2k-Life project summary"></a></p>
 
-I combined Review and Takeout into a multi-store platform. Customers can follow a restaurant review to the menu, order a meal and track it with one account.
+A multi-store local commerce platform uniting reviews, merchant onboarding and store delivery across five React 19 + Vite 8 web apps (review site, mobile ordering, merchant console, platform console and rider app). Customers use one account to browse reviews, claim vouchers, order meals, track delivery and file refund appeals.
+
+> `v1.0.0` is released and the project is now in maintenance mode (bug fixes, security patches and documentation maintenance only).
 
 <details>
 <summary><strong>Implementation and tests</strong></summary>
 
-- **Merchant isolation**　MySQL views limit each merchant to its own data. Store managers assign permissions for order handling, delivery and refunds.
-- **Flash sales**　A Redis Lua script atomically checks the one-per-customer limit and reserves stock. Workers process voucher orders asynchronously via Redis Streams.
-- **Stock recovery**　Canceled or rejected orders release only the quantities reserved. Repeated requests cannot restore stock twice.
-- **Delivery vouchers**　Customers claim vouchers in Review and use them in Takeout. The system locks a voucher at checkout, redeems it on payment and returns it on eligible cancellations.
-- **Architecture and tests**　Review and Takeout run in one Spring Boot process with separate local transactions. Integration tests cover cross-store access, concurrent stock updates and cancellations.
+- **Two-stage onboarding & isolation**　Shop listing approval and delivery approval are separated. MySQL views scope each merchant to its own data, while store managers assign permissions for orders, delivery, refunds and in-store voucher redemption.
+- **Vouchers & flash sales**　A Redis Lua script atomically checks per-customer limits and reserves stock, with Redis Streams processing flash-sale orders asynchronously. In-store vouchers support dynamic redemption codes, cancellation and refunds; delivery coupons lock at checkout, redeem on payment and return on eligible cancellations.
+- **Store delivery & stock recovery**　Managers assign store riders with delivery areas and order limits; riders accept, pick up and complete orders in the standalone rider app. Canceled or rejected orders restore only reserved quantities idempotently, and customers can appeal rejected refunds to the platform.
+- **Platform governance & analytics**　Platform admins review shop and delivery applications, moderate reported content, manage users and export period-over-period analytics.
+- **Architecture and tests**　Review and Takeout run in one Spring Boot 4.2 (Java 21) process with separate local transactions, async outbox tables and shared Redis. Automated tests cover cross-store access, voucher trading, concurrent stock updates and fulfillment flows.
 
 </details>
 
-`Java` `Spring Boot` `MyBatis-Plus` `MySQL` `Redis` `Redisson` `WebSocket` `React` `TypeScript`
+`Java` `Spring Boot` `MyBatis-Plus` `MySQL` `Redis` `Redisson` `WebSocket` `React` `TypeScript` `Vite`
 
 [GitHub](https://github.com/ease2K/ease2k-Life-public) · [Developer guide](https://github.com/ease2K/ease2k-Life-public/blob/main/GUIDE.md) · [Project notes](https://eas1ng-ease2k.cn/entry/ease2k-life)
 
